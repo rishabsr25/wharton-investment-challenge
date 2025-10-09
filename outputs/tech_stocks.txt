@@ -1,0 +1,780 @@
+1	NVDA	NVIDIA Corporation	4,709.58B	2.49%	115,509,469	165.22B
+2	MSFT	Microsoft Corporation	3,860.27B	-1.05%	7,647,702	281.72B
+3	AAPL	Apple Inc.	3,767.98B	-1.61%	17,488,602	408.63B
+4	AVGO	Broadcom Inc.	1,622.94B	-0.53%	7,854,859	59.93B
+5	TSM	Taiwan Semiconductor Manufacturing Company Limited	1,221.00B	-1.91%	5,765,877	116.30B
+6	ORCL	Oracle Corporation	849.02B	3.18%	15,432,824	59.02B
+7	PLTR	Palantir Technologies Inc.	433.14B	-0.53%	21,395,030	3.44B
+8	ASML	ASML Holding N.V.	383.26B	-0.44%	739,570	37.68B
+9	AMD	Advanced Micro Devices, Inc.	378.40B	-1.01%	60,515,838	29.60B
+10	SAP	SAP SE	320.91B	-0.61%	609,930	42.15B
+11	CSCO	Cisco Systems, Inc.	275.50B	-0.91%	9,808,500	56.65B
+12	IBM	International Business Machines Corporation	267.81B	-0.68%	3,034,920	64.04B
+13	CRM	Salesforce, Inc.	234.08B	2.27%	3,553,589	39.50B
+14	MU	Micron Technology, Inc.	215.83B	-2.17%	11,318,333	37.38B
+15	SHOP	Shopify Inc.	212.40B	-1.80%	3,640,856	10.01B
+16	UBER	Uber Technologies, Inc.	203.66B	-1.63%	4,708,480	47.33B
+17	ANET	Arista Networks Inc	196.94B	-0.43%	3,300,436	7.95B
+18	NOW	ServiceNow, Inc.	190.45B	0.37%	483,797	12.06B
+19	INTU	Intuit Inc.	181.67B	-0.94%	771,409	18.83B
+20	SONY	Sony Group Corporation	181.39B	0.27%	2,616,730	90.20B
+21	INTC	Intel Corporation	179.18B	0.63%	54,669,555	53.07B
+22	LRCX	Lam Research Corporation	179.03B	-0.40%	2,966,920	18.44B
+23	ARM	Arm Holdings plc	178.62B	1.14%	5,021,023	4.12B
+24	QCOM	QUALCOMM Incorporated	175.94B	-2.31%	2,460,798	43.26B
+25	AMAT	Applied Materials, Inc.	175.25B	1.14%	3,180,049	28.61B
+26	TXN	Texas Instruments Incorporated	162.34B	-1.67%	1,331,866	16.68B
+27	ACN	Accenture plc	157.54B	-0.02%	1,779,378	69.67B
+28	APH	Amphenol Corporation	152.57B	-0.66%	1,285,082	18.82B
+29	PANW	Palo Alto Networks, Inc.	146.46B	-0.65%	1,960,341	9.22B
+30	ADBE	Adobe Inc.	145.62B	-0.26%	1,266,368	23.18B
+31	KLAC	KLA Corporation	137.52B	-1.72%	270,385	12.16B
+32	CRWD	CrowdStrike Holdings, Inc.	128.10B	0.10%	1,052,875	4.34B
+33	ADP	Automatic Data Processing, Inc.	116.42B	-1.14%	341,518	20.56B
+34	ADI	Analog Devices, Inc.	116.30B	-0.64%	860,850	10.39B
+35	DELL	Dell Technologies Inc.	105.21B	-4.59%	7,633,690	101.45B
+36	CDNS	Cadence Design Systems, Inc.	94.43B	-0.99%	392,951	5.09B
+37	MSTR	Strategy Inc	92.43B	-2.58%	5,661,024	462.32M
+38	SNPS	Synopsys, Inc.	89.74B	-1.28%	757,880	6.44B
+39	SNOW	Snowflake Inc.	85.75B	1.17%	3,159,423	4.12B
+40	MRVL	Marvell Technology, Inc.	78.99B	-0.94%	6,080,910	7.23B
+41	NET	Cloudflare, Inc.	76.93B	0.35%	684,628	1.88B
+42	MSI	Motorola Solutions, Inc.	76.09B	-1.20%	143,171	11.09B
+43	GLW	Corning Incorporated	74.17B	-0.55%	2,046,905	14.21B
+44	CRWV	CoreWeave, Inc.	72.81B	0.33%	11,275,680	3.53B
+45	INFY	Infosys Limited	70.48B	1.55%	8,737,056	19.50B
+46	FI	Fiserv, Inc.	68.73B	-0.06%	1,629,736	21.11B
+47	ADSK	Autodesk, Inc.	66.46B	0.30%	672,951	6.61B
+48	FTNT	Fortinet, Inc.	66.12B	-0.20%	1,514,570	6.34B
+49	TEL	TE Connectivity plc	65.68B	-0.96%	491,609	16.58B
+50	WDAY	Workday, Inc.	64.09B	0.75%	823,023	8.96B
+51	DDOG	Datadog, Inc.	57.54B	0.52%	1,166,630	3.02B
+52	ROP	Roper Technologies, Inc.	55.66B	-0.53%	215,028	7.47B
+53	NXPI	NXP Semiconductors N.V.	55.63B	-2.21%	976,004	12.12B
+54	ZS	Zscaler, Inc.	49.98B	0.58%	480,130	2.67B
+55	GRMN	Garmin Ltd.	49.65B	-0.70%	117,916	6.76B
+56	XYZ	Block, Inc.	49.39B	-0.11%	1,698,290	23.83B
+57	STX	Seagate Technology Holdings plc	47.28B	-0.91%	1,474,342	9.10B
+58	MPWR	Monolithic Power Systems, Inc.	46.46B	-1.10%	481	2.54B
+59	PAYX	Paychex, Inc.	45.16B	-0.87%	564,436	5.79B
+60	FICO	Fair Isaac Corporation	41.52B	2.04%	58,691	1.93B
+61	WDC	Western Digital Corporation	40.96B	-1.39%	2,945,897	9.52B
+62	UI	Ubiquiti Inc.	40.79B	-1.20%	65,924	2.57B
+63	TEAM	Atlassian Corporation	39.34B	0.29%	1,064,342	5.22B
+64	ALAB	Astera Labs, Inc.	38.15B	4.62%	2,457,015	605.55M
+65	FIS	Fidelity National Information Services, Inc.	35.74B	0.41%	1,012,755	10.32B
+66	MCHP	Microchip Technology Incorporated	35.41B	-1.94%	1,145,550	4.24B
+67	SMCI	Super Micro Computer, Inc.	34.81B	-0.17%	17,246,143	21.97B
+68	HPE	Hewlett Packard Enterprise Company	34.62B	0.61%	9,296,593	33.08B
+69	FIG	Figma, Inc.	33.49B	-3.80%	7,994,374	893.42M
+70	CTSH	Cognizant Technology Solutions Corporation	33.47B	0.20%	1,447,962	20.49B
+71	ASTS	AST SpaceMobile, Inc.	31.58B	7.65%	10,188,066	4.89M
+72	PSTG	Pure Storage, Inc.	30.46B	-0.47%	647,070	3.35B
+73	KEYS	Keysight Technologies, Inc.	29.40B	-0.65%	148,526	5.24B
+74	CLS	Celestica Inc.	29.33B	-0.52%	605,031	10.59B
+75	WIT	Wipro Limited	29.05B	2.07%	4,593,284	10.41B
+76	ERIC	Telefonaktiebolaget LM Ericsson (publ)	28.38B	-3.75%	10,013,292	25.85B
+77	NOK	Nokia Oyj	27.64B	-0.68%	23,672,692	22.60B
+78	BR	Broadridge Financial Solutions, Inc.	27.43B	-0.68%	108,654	6.89B
+79	TDY	Teledyne Technologies Incorporated	27.27B	-1.08%	58,491	5.91B
+80	MDB	MongoDB, Inc.	27.18B	2.23%	623,417	2.22B
+81	CRDO	Credo Technology Group Holding Ltd	26.05B	1.15%	2,512,701	600.14M
+82	CYBR	CyberArk Software Ltd.	25.78B	-0.66%	650,953	1.20B
+83	STM	STMicroelectronics N.V.	25.59B	-1.18%	2,132,399	11.86B
+84	ASX	ASE Technology Holding Co., Ltd.	25.45B	-1.69%	2,455,469	21.24B
+85	FSLR	First Solar, Inc.	25.42B	2.43%	606,207	4.34B
+86	LDOS	Leidos Holdings, Inc.	25.21B	-0.89%	164,072	17.05B
+87	AFRM	Affirm Holdings, Inc.	25.17B	2.70%	3,443,879	3.22B
+88	HPQ	HP Inc.	25.14B	-0.48%	4,026,732	54.71B
+89	GRAB	Grab Holdings Limited	25.01B	-3.54%	21,751,176	3.07B
+90	VRSN	VeriSign, Inc.	24.68B	-1.38%	214,195	1.60B
+91	ZM	Zoom Communications Inc.	24.46B	2.34%	1,126,870	4.75B
+92	PTC	PTC Inc.	24.31B	-0.25%	165,539	2.47B
+93	HUBS	HubSpot, Inc.	24.12B	-0.41%	270,565	2.85B
+94	NTAP	NetApp, Inc.	23.87B	-1.86%	431,911	6.59B
+95	IOT	Samsara Inc.	23.16B	0.20%	1,305,322	1.43B
+96	TER	Teradyne, Inc.	22.83B	-0.74%	684,591	2.83B
+97	CIEN	Ciena Corporation	22.61B	0.38%	703,631	4.54B
+98	IONQ	IonQ, Inc.	22.42B	1.39%	12,907,315	52.37M
+99	TYL	Tyler Technologies, Inc.	22.17B	-1.00%	166,952	2.25B
+100	FLEX	Flex Ltd.	22.07B	-1.75%	1,051,676	26.07B
+101	JBL	Jabil Inc.	22.00B	-0.75%	286,583	29.80B
+102	TOST	Toast, Inc.	21.77B	1.74%	2,121,506	5.53B
+103	CHKP	Check Point Software Technologies Ltd.	21.31B	-1.26%	212,687	2.64B
+104	SSNC	SS&C Technologies Holdings, Inc.	20.93B	-1.28%	430,018	6.05B
+105	CPAY	Corpay, Inc.	20.69B	0.26%	103,457	4.17B
+106	ON	ON Semiconductor Corporation	20.40B	-1.95%	2,161,786	6.40B
+107	GIB	CGI Inc.	20.09B	-0.88%	40,310	11.41B
+108	CDW	CDW Corporation	20.01B	-2.71%	426,162	21.88B
+109	GWRE	Guidewire Software, Inc.	19.83B	1.67%	134,768	1.20B
+110	FFIV	F5, Inc.	19.53B	-0.78%	116,426	3.02B
+111	GFS	GlobalFoundries Inc.	19.49B	-2.20%	775,499	6.84B
+112	SNDK	Sandisk Corporation	18.99B	-1.71%	2,053,622	7.36B
+113	IT	Gartner, Inc.	18.84B	1.97%	316,925	6.42B
+114	TRMB	Trimble Inc.	18.84B	-1.60%	266,900	3.58B
+115	UMC	United Microelectronics Corporation	18.73B	-1.52%	1,331,933	8.12B
+116	COHR	Coherent Corp.	18.67B	2.73%	1,514,816	5.81B
+117	GDDY	GoDaddy Inc.	18.65B	-0.43%	328,803	4.75B
+118	NTNX	Nutanix, Inc.	18.60B	-2.77%	2,297,997	2.54B
+119	TWLO	Twilio Inc.	17.68B	1.04%	733,142	4.73B
+120	RBRK	Rubrik, Inc.	17.12B	2.90%	1,147,488	1.08B
+121	FTV	Fortive Corporation	16.71B	-0.93%	555,983	6.15B
+122	GEN	Gen Digital Inc.	16.68B	-0.59%	1,030,405	4.23B
+123	OKTA	Okta, Inc.	16.47B	0.87%	813,165	2.76B
+124	BSY	Bentley Systems, Incorporated	16.10B	0.55%	936,726	1.42B
+125	U	Unity Software Inc.	15.87B	2.65%	5,462,151	1.78B
+126	LOGI	Logitech International S.A.	15.78B	-2.55%	297,235	4.61B
+127	DUOL	Duolingo, Inc.	15.65B	-1.62%	563,366	885.15M
+128	ZBRA	Zebra Technologies Corporation	15.16B	-2.96%	239,743	5.19B
+129	RGTI	Rigetti Computing, Inc.	14.77B	5.38%	99,780,809	7.93M
+130	DT	Dynatrace, Inc.	14.68B	0.54%	406,002	1.78B
+131	KSPI	Joint Stock Company Kaspi.kz	14.48B	-1.73%	690,550	6.13B
+132	DOCU	DocuSign, Inc.	14.34B	-0.29%	967,454	3.10B
+133	ENTG	Entegris, Inc.	13.98B	-2.51%	653,929	3.22B
+134	FN	Fabrinet	13.43B	-1.94%	122,162	3.42B
+135	YMM	Full Truck Alliance Co. Ltd.	13.42B	-1.80%	1,942,948	1.70B
+136	SNX	TD SYNNEX Corporation	12.77B	-2.57%	113,303	60.97B
+137	SAIL	SailPoint, Inc.	12.62B	1.11%	770,450	970.21M
+138	NXT	Nextracker Inc.	12.51B	7.68%	808,129	3.10B
+139	MANH	Manhattan Associates, Inc.	12.38B	-2.00%	151,201	1.06B
+140	QBTS	D-Wave Quantum Inc.	11.85B	1.20%	40,370,060	22.28M
+141	CACI	CACI International Inc	11.52B	-0.55%	24,033	8.63B
+142	PAYC	Paycom Software, Inc.	11.51B	-0.21%	175,283	1.96B
+143	LITE	Lumentum Holdings Inc.	11.43B	-1.18%	679,628	1.65B
+144	PCOR	Procore Technologies, Inc.	11.32B	1.26%	327,234	1.23B
+145	SWKS	Skyworks Solutions, Inc.	11.00B	-2.65%	375,878	4.01B
+146	AKAM	Akamai Technologies, Inc.	10.89B	-0.99%	328,359	4.08B
+147	DAY	Dayforce Inc.	10.81B	-0.26%	958,421	1.85B
+148	JKHY	Jack Henry & Associates, Inc.	10.79B	-0.60%	199,029	2.38B
+149	RMBS	Rambus Inc.	10.55B	-1.34%	425,988	645.49M
+150	LSCC	Lattice Semiconductor Corporation	10.08B	-0.05%	247,473	488.63M
+151	AUR	Aurora Innovation, Inc.	10.07B	-2.24%	3,953,868	1.00M
+152	MNDY	monday.com Ltd.	9.85B	3.70%	310,115	1.10B
+153	MTSI	MACOM Technology Solutions Holdings, Inc.	9.82B	-0.95%	152,641	906.80M
+154	OTEX	Open Text Corporation	9.73B	0.87%	274,742	5.17B
+155	NVMI	Nova Ltd.	9.57B	0.35%	67,945	807.09M
+156	PEGA	Pegasystems Inc.	9.52B	-0.94%	242,880	1.68B
+157	PATH	UiPath Inc.	9.50B	14.83%	52,324,633	1.50B
+158	TTAN	ServiceTitan, Inc.	9.47B	2.64%	209,779	866.37M
+159	PSN	Parsons Corporation	9.42B	-1.24%	145,131	6.68B
+160	IDCC	InterDigital, Inc.	9.02B	-0.28%	98,383	892.58M
+161	DOX	Amdocs Limited	9.01B	-0.50%	210,457	4.65B
+162	MKSI	MKS Inc.	8.95B	0.20%	282,193	3.74B
+163	ESTC	Elastic N.V.	8.79B	-0.64%	522,802	1.55B
+164	NICE	NICE Ltd.	8.63B	0.33%	140,996	2.84B
+165	NTSK	Netskope, Inc.	8.50B	-1.07%	444,193	615.51M
+166	PCTY	Paylocity Holding Corporation	8.49B	-0.16%	74,900	1.60B
+167	EPAM	EPAM Systems, Inc.	8.41B	0.01%	100,048	5.07B
+168	DSGX	The Descartes Systems Group Inc.	8.37B	-1.17%	229,324	684.78M
+169	APPF	AppFolio, Inc.	8.36B	-0.67%	67,070	862.67M
+170	QRVO	Qorvo, Inc.	8.34B	-1.70%	178,653	3.65B
+171	TSEM	Tower Semiconductor Ltd.	8.31B	0.24%	353,822	1.49B
+172	LYFT	Lyft, Inc.	8.24B	-4.16%	10,248,583	6.11B
+173	LIF	Life360, Inc.	8.22B	0.34%	168,270	427.40M
+174	CFLT	Confluent, Inc.	8.13B	5.72%	6,295,717	1.06B
+175	SITM	SiTime Corporation	7.95B	-2.20%	49,922	255.62M
+176	DBX	Dropbox, Inc.	7.95B	-0.32%	435,234	2.53B
+177	GTLB	GitLab Inc.	7.94B	0.55%	851,761	857.95M
+178	PONY	Pony AI Inc.	7.92B	-4.99%	2,754,779	85.74M
+179	CHYM	Chime Financial, Inc.	7.88B	-0.70%	685,514	1.94B
+180	CGNX	Cognex Corporation	7.79B	-0.75%	273,712	929.56M
+181	APLD	Applied Digital Corporation	7.78B	1.57%	13,225,555	144.19M
+182	WIX	Wix.com Ltd.	7.77B	3.25%	762,469	1.87B
+183	CVLT	Commvault Systems, Inc.	7.76B	-1.72%	255,103	1.05B
+184	KVYO	Klaviyo, Inc.	7.66B	-2.26%	794,733	1.08B
+185	SOUN	SoundHound AI, Inc.	7.64B	-0.74%	28,823,171	131.45M
+186	GDS	GDS Holdings Limited	7.63B	0.66%	1,128,566	1.53B
+187	SRAD	Sportradar Group AG	7.61B	-0.16%	775,727	1.40B
+188	INFA	Informatica Inc.	7.59B	-0.10%	57,681	1.66B
+189	AMKR	Amkor Technology, Inc.	7.54B	-0.39%	845,259	6.32B
+190	VRNS	Varonis Systems, Inc.	7.07B	-0.27%	297,515	595.17M
+191	G	Genpact Limited	7.00B	-1.24%	464,539	4.93B
+192	FOUR	Shift4 Payments, Inc.	6.99B	-0.57%	490,896	3.61B
+193	SANM	Sanmina Corporation	6.95B	-3.14%	461,016	8.05B
+194	KD	Kyndryl Holdings, Inc.	6.87B	-1.33%	535,257	15.06B
+195	EXLS	ExlService Holdings, Inc.	6.83B	-0.40%	273,724	1.97B
+196	OLED	Universal Display Corporation	6.76B	-1.81%	66,393	661.99M
+197	ONTO	Onto Innovation Inc.	6.74B	-1.18%	356,347	1.04B
+198	CRUS	Cirrus Logic, Inc.	6.39B	-1.74%	74,015	1.93B
+199	LFUS	Littelfuse, Inc.	6.38B	-0.49%	28,888	2.26B
+200	BULL	Webull Corporation	6.30B	0.71%	34,683,087	457.10M
+201	ARW	Arrow Electronics, Inc.	6.07B	-2.10%	131,597	28.50B
+202	CCCS	CCC Intelligent Solutions Holdings Inc.	6.06B	-0.53%	1,429,900	996.96M
+203	S	SentinelOne, Inc.	6.04B	0.11%	1,218,306	907.38M
+204	SMTC	Semtech Corporation	6.00B	-1.90%	323,220	996.48M
+205	PI	Impinj, Inc.	6.00B	-2.96%	152,275	358.94M
+206	TTMI	TTM Technologies, Inc.	5.85B	-3.25%	1,036,074	2.65B
+207	VNT	Vontier Corporation	5.82B	-0.65%	271,166	3.04B
+208	ITRI	Itron, Inc.	5.78B	-0.91%	107,888	2.44B
+209	FROG	JFrog Ltd.	5.61B	0.02%	273,263	474.76M
+210	ACIW	ACI Worldwide, Inc.	5.43B	-0.52%	166,699	1.70B
+211	CORZ	Core Scientific, Inc.	5.42B	0.51%	13,827,428	348.43M
+212	WEX	WEX Inc.	5.41B	-0.78%	66,755	2.60B
+213	ESE	ESCO Technologies Inc.	5.30B	-2.05%	37,056	1.12B
+214	BILL	BILL Holdings, Inc.	5.29B	-0.17%	614,013	1.46B
+215	CAMT	Camtek Ltd.	5.29B	-1.23%	128,631	471.59M
+216	LPL	LG Display Co., Ltd.	5.18B	-0.09%	302,208	19.44B
+217	BMI	Badger Meter, Inc.	5.16B	-2.25%	84,456	873.93M
+218	CWAN	Clearwater Analytics Holdings, Inc.	5.15B	-1.19%	615,328	551.09M
+219	ENPH	Enphase Energy, Inc.	5.08B	7.77%	4,940,426	1.48B
+220	ALGM	Allegro MicroSystems, Inc.	5.08B	-3.01%	1,323,728	761.49M
+221	INGM	Ingram Micro Holding Corporation	5.04B	-1.96%	391,398	50.18B
+222	ZETA	Zeta Global Holdings Corp.	4.98B	5.82%	8,716,115	1.16B
+223	WK	Workiva Inc.	4.94B	-0.66%	158,854	806.98M
+224	RAL	Ralliant Corporation	4.91B	-2.22%	132,714	2.06B
+225	RUN	Sunrun Inc.	4.85B	8.38%	5,937,276	2.13B
+226	STNE	StoneCo Ltd.	4.80B	-1.21%	1,450,044	2.53B
+227	BOX	Box, Inc.	4.80B	0.24%	299,961	1.13B
+228	VSAT	Viasat, Inc.	4.71B	-1.63%	1,006,833	4.56B
+229	QLYS	Qualys, Inc.	4.67B	0.22%	107,534	637.02M
+230	CLBT	Cellebrite DI Ltd.	4.64B	-0.05%	341,244	436.73M
+231	SAIC	Science Applications International Corporation	4.60B	-1.32%	104,584	7.46B
+232	ST	Sensata Technologies Holding plc	4.55B	-0.92%	494,811	3.75B
+233	OS	OneStream, Inc.	4.49B	-0.05%	361,529	545.51M
+234	BDC	Belden Inc.	4.47B	-2.25%	86,673	2.62B
+235	SLAB	Silicon Laboratories Inc.	4.36B	-1.50%	36,887	703.20M
+236	KC	Kingsoft Cloud Holdings Limited	4.25B	-2.45%	968,349	1.18B
+237	OSIS	OSI Systems, Inc.	4.20B	0.44%	57,961	1.71B
+238	DLO	DLocal Limited	4.19B	0.92%	680,039	863.48M
+239	AVT	Avnet, Inc.	4.15B	-1.37%	274,678	22.20B
+240	SPSC	SPS Commerce, Inc.	4.05B	-1.59%	154,665	703.54M
+241	VERX	Vertex, Inc.	4.03B	-1.10%	477,307	710.51M
+242	YOU	Clear Secure, Inc.	4.03B	0.10%	869,506	835.53M
+243	PAY	Paymentus Holdings, Inc.	4.01B	0.28%	142,002	1.04B
+244	BTDR	Bitdeer Technologies Group	3.99B	-5.61%	2,794,015	356.76M
+245	QTWO	Q2 Holdings, Inc.	3.98B	-0.75%	244,686	742.95M
+246	PLXS	Plexus Corp.	3.96B	-0.49%	89,673	4.03B
+247	QUBT	Quantum Computing Inc.	3.89B	0.14%	23,340,557	263.00K
+248	CALX	Calix, Inc.	3.88B	-1.00%	81,191	869.19M
+249	ONDS	Ondas Holdings Inc.	3.78B	-3.73%	21,947,926	16.13M
+250	VRRM	Verra Mobility Corporation	3.77B	-1.54%	228,815	906.33M
+251	NOVT	Novanta Inc.	3.76B	1.85%	118,587	956.88M
+252	DOCN	DigitalOcean Holdings, Inc.	3.66B	6.10%	1,119,548	832.81M
+253	VIA	Via Transportation, Inc.	3.65B	-1.54%	47,183	380.77M
+254	IPGP	IPG Photonics Corporation	3.64B	-1.74%	38,936	945.99M
+255	ASAN	Asana, Inc.	3.64B	1.55%	2,647,468	756.42M
+256	AMBA	Ambarella, Inc.	3.60B	-0.92%	107,296	348.05M
+257	TENB	Tenable Holdings, Inc.	3.59B	-0.74%	256,131	949.25M
+258	EEFT	Euronet Worldwide, Inc.	3.45B	0.58%	309,379	4.14B
+259	COMM	CommScope Holding Company, Inc.	3.44B	3.05%	2,027,346	4.75B
+260	NSIT	Insight Enterprises, Inc.	3.40B	-2.39%	63,209	8.36B
+261	GTM	ZoomInfo Technologies Inc.	3.32B	0.10%	666,278	1.23B
+262	WRD	WeRide Inc.	3.32B	-5.78%	4,586,766	57.30M
+263	FRSH	Freshworks Inc.	3.28B	0.54%	914,674	782.10M
+264	WNS	WNS (Holdings) Limited	3.28B	0.06%	185,928	1.35B
+265	ARX	Accelerant Holdings	3.27B	-0.67%	348,077	690.00M
+266	RELY	Remitly Global, Inc.	3.22B	-1.82%	664,244	1.46B
+267	SIMO	Silicon Motion Technology Corporation	3.22B	0.89%	160,217	768.74M
+268	AVPT	AvePoint, Inc.	3.21B	-0.72%	256,704	373.07M
+269	INTA	Intapp, Inc.	3.20B	-0.66%	166,756	504.12M
+270	BRZE	Braze, Inc.	3.12B	-0.28%	504,240	654.62M
+271	BL	BlackLine, Inc.	3.10B	-1.19%	157,815	674.33M
+272	AGYS	Agilysys, Inc.	3.09B	0.45%	35,081	288.79M
+273	ODD	Oddity Tech Ltd.	3.03B	-9.35%	787,023	751.85M
+274	CNXC	Concentrix Corporation	2.99B	-0.23%	154,748	9.72B
+275	BLKB	Blackbaud, Inc.	2.98B	-0.78%	225,184	1.14B
+276	NCNO	nCino, Inc.	2.98B	-1.38%	383,490	573.12M
+277	FORM	FormFactor, Inc.	2.94B	-0.10%	222,199	764.55M
+278	NATL	NCR Atleos Corporation	2.93B	-0.79%	350,588	4.27B
+279	INOD	Innodata Inc.	2.90B	-2.38%	595,537	228.14M
+280	VIAV	Viavi Solutions Inc.	2.82B	-1.33%	317,403	1.08B
+281	BB	BlackBerry Limited	2.80B	0.42%	3,996,554	536.60M
+282	DAVE	Dave Inc.	2.80B	-0.31%	66,466	433.07M
+283	EXTR	Extreme Networks, Inc.	2.79B	1.43%	491,321	1.14B
+284	PAGS	PagSeguro Digital Ltd.	2.70B	-0.91%	1,158,643	3.54B
+285	BBAI	BigBear.ai Holdings, Inc.	2.67B	-1.10%	59,824,455	152.56M
+286	AI	C3.ai, Inc.	2.64B	0.21%	2,876,882	372.10M
+287	ACMR	ACM Research, Inc.	2.64B	-1.98%	336,418	815.17M
+288	GLOB	Globant S.A.	2.63B	0.64%	334,271	2.48B
+289	SYNA	Synaptics Incorporated	2.61B	-2.03%	55,936	1.07B
+290	ACLS	Axcelis Technologies, Inc.	2.61B	-0.33%	236,135	896.09M
+291	ALRM	Alarm.com Holdings, Inc.	2.59B	0.21%	74,800	975.87M
+292	VNET	VNET Group, Inc.	2.59B	-2.78%	3,132,363	1.26B
+293	RNG	RingCentral, Inc.	2.52B	2.88%	306,194	2.46B
+294	ALKT	Alkami Technology, Inc.	2.48B	-0.21%	154,108	385.46M
+295	SEDG	SolarEdge Technologies, Inc.	2.48B	17.19%	3,826,378	940.56M
+296	ORBS	Eightco Holdings Inc.	2.45B	-4.19%	2,295,086	43.87M
+297	CLVT	Clarivate Plc	2.44B	-2.55%	692,779	2.50B
+298	PTRN	Pattern Group Inc.	2.44B	-0.93%	195,978	2.09B
+299	GRND	Grindr Inc.	2.42B	-4.11%	703,285	385.10M
+300	DIOD	Diodes Incorporated	2.42B	-0.88%	68,848	1.39B
+301	DXC	DXC Technology Company	2.41B	1.12%	349,763	12.79B
+302	SPNS	Sapiens International Corporation N.V.	2.40B	0.02%	234,115	549.04M
+303	PGY	Pagaya Technologies Ltd.	2.33B	0.69%	2,036,320	1.15B
+304	VICR	Vicor Corporation	2.33B	0.74%	62,472	379.35M
+305	FORTY	Formula Systems (1985) Ltd.	2.32B	5.52%	1,000	2.89B
+306	MQ	Marqeta, Inc.	2.29B	0.39%	474,445	553.22M
+307	APPN	Appian Corporation	2.21B	1.12%	123,594	657.80M
+308	PAYO	Payoneer Global Inc.	2.18B	-1.63%	956,688	1.02B
+309	VSH	Vishay Intertechnology, Inc.	2.17B	-0.31%	236,985	2.93B
+310	SONO	Sonos, Inc.	2.14B	-1.88%	344,802	1.41B
+311	KLIC	Kulicke and Soffa Industries, Inc.	2.12B	0.05%	118,251	657.84M
+312	POWI	Power Integrations, Inc.	2.12B	-1.82%	149,858	442.47M
+313	DBD	Diebold Nixdorf, Incorporated	2.11B	0.24%	42,996	3.67B
+314	ASGN	ASGN Incorporated	2.10B	-0.81%	78,349	4.00B
+315	MFH	Mercurity Fintech Holding Inc.	2.09B	0.33%	108,746	1.01M
+316	AVDX	AvidXchange Holdings, Inc.	2.07B	0.15%	186,849	446.72M
+317	TDC	Teradata Corporation	2.05B	-1.98%	567,183	1.68B
+318	EVTC	EVERTEC, Inc.	2.05B	-0.62%	70,319	886.59M
+319	EVCM	EverCommerce Inc.	2.01B	-	46,139	710.68M
+320	KN	Knowles Corporation	2.01B	-1.06%	159,531	563.10M
+321	AAOI	Applied Optoelectronics, Inc.	2.01B	-0.03%	3,186,342	368.23M
+322	PRGS	Progress Software Corporation	1.99B	0.89%	199,405	940.13M
+323	BTQ	BTQ Technologies Corp.	1.97B	-8.13%	9,168,096	653.73K
+324	DQ	Daqo New Energy Corp.	1.94B	2.38%	407,166	592.96M
+325	PLUS	ePlus inc.	1.90B	-2.64%	29,514	2.17B
+326	NTCT	NetScout Systems, Inc.	1.89B	-0.38%	90,612	834.86M
+327	NN	NextNav Inc.	1.88B	-2.03%	404,932	6.26M
+328	CXM	Sprinklr, Inc.	1.87B	0.26%	440,290	820.77M
+329	TSAT	Telesat Corporation	1.86B	6.22%	148,152	358.75M
+330	DV	DoubleVerify Holdings, Inc.	1.85B	0.09%	503,313	714.26M
+331	OUST	Ouster, Inc.	1.83B	3.23%	1,382,271	125.85M
+332	RAMP	LiveRamp Holdings, Inc.	1.82B	-2.32%	169,969	764.44M
+333	NYAX	Nayax Ltd.	1.81B	-0.81%	2,688	348.66M
+334	SUPX	SuperX AI Technology Limited	1.80B	-3.89%	238,752	1.98M
+335	BELFB	Bel Fuse Inc.	1.80B	1.28%	47,849	594.03M
+336	RZLV	Rezolve AI PLC	1.79B	-4.97%	10,451,162	5.30M
+337	VECO	Veeco Instruments Inc.	1.78B	-0.77%	328,848	700.33M
+338	CSGS	CSG Systems International, Inc.	1.77B	-0.19%	40,144	1.21B
+339	ADEA	Adeia Inc.	1.77B	-2.30%	210,212	378.67M
+340	FIVN	Five9, Inc.	1.71B	0.64%	766,824	1.11B
+341	NVTS	Navitas Semiconductor Corporation	1.67B	1.49%	42,256,310	68.17M
+342	KARO	Karooooo Ltd.	1.67B	-1.10%	13,524	264.21M
+343	ALIT	Alight, Inc.	1.65B	-1.89%	17,390,205	2.31B
+344	VYX	NCR Voyix Corporation	1.64B	-1.74%	319,363	2.68B
+345	LSPD	Lightspeed Commerce Inc.	1.62B	-1.96%	120,952	1.12B
+346	PRCH	Porch Group, Inc.	1.62B	0.45%	580,068	435.60M
+347	KDK	Kodiak AI, Inc.	1.61B	11.59%	973,894	-
+348	FLYW	Flywire Corporation	1.59B	-0.54%	152,915	539.71M
+349	HIMX	Himax Technologies, Inc.	1.58B	0.28%	367,532	889.56M
+350	TUYA	Tuya Inc.	1.58B	1.74%	800,122	318.49M
+351	SHLS	Shoals Technologies Group, Inc.	1.58B	6.67%	2,917,645	400.35M
+352	PAR	PAR Technology Corporation	1.54B	1.56%	427,703	418.02M
+353	PD	PagerDuty, Inc.	1.53B	0.43%	912,767	483.61M
+354	CNXN	PC Connection, Inc.	1.52B	-1.21%	25,517	2.89B
+355	ROG	Rogers Corporation	1.52B	-1.05%	20,765	795.80M
+356	BELFA	Bel Fuse Inc.	1.51B	1.18%	2,542	594.03M
+357	LASR	nLIGHT, Inc.	1.51B	-1.14%	187,046	216.91M
+358	MLNK	MeridianLink, Inc.	1.48B	0.08%	154,657	325.89M
+359	NABL	N-able, Inc.	1.45B	0.91%	161,200	482.40M
+360	DFIN	Donnelley Financial Solutions, Inc.	1.44B	-1.50%	45,932	755.00M
+361	ARRY	Array Technologies, Inc.	1.44B	10.85%	3,004,359	1.17B
+362	JAMF	Jamf Holding Corp.	1.40B	0.71%	281,866	666.38M
+363	MXL	MaxLinear, Inc.	1.40B	-0.86%	139,840	378.02M
+364	PLAB	Photronics, Inc.	1.38B	-0.34%	266,610	856.15M
+365	AMPL	Amplitude, Inc.	1.38B	0.87%	255,914	316.57M
+366	DGII	Digi International Inc.	1.34B	-0.90%	36,486	420.94M
+367	BHE	Benchmark Electronics, Inc.	1.34B	-1.84%	30,566	2.59B
+368	ATEN	A10 Networks, Inc.	1.32B	-0.92%	78,561	276.45M
+369	TASK	TaskUs, Inc.	1.31B	-2.34%	1,288,779	1.10B
+370	VMEO	Vimeo, Inc.	1.29B	0.26%	980,059	415.40M
+371	JKS	JinkoSolar Holding Co., Ltd.	1.29B	3.31%	514,989	11.45B
+372	FSLY	Fastly, Inc.	1.26B	-	768,790	570.97M
+373	WYFI	WhiteFiber, Inc.	1.26B	-2.68%	380,838	62.30M
+374	UCTT	Ultra Clean Holdings, Inc.	1.26B	-1.94%	68,489	2.14B
+375	TIXT	TELUS International (Cda) Inc.	1.25B	-0.11%	107,833	2.72B
+376	MNTN	MNTN, Inc.	1.23B	-3.08%	93,392	259.91M
+377	UPBD	Upbound Group, Inc.	1.23B	-1.40%	141,498	4.48B
+378	VRNT	Verint Systems Inc.	1.22B	-	384,510	893.84M
+379	RPD	Rapid7, Inc.	1.21B	1.46%	192,448	855.36M
+380	CRCT	Cricut, Inc.	1.18B	-2.29%	138,113	711.95M
+381	HLIT	Harmonic Inc.	1.17B	-0.48%	336,074	689.08M
+382	YALA	Yalla Group Limited	1.14B	-0.68%	127,590	348.19M
+383	RDWR	Radware Ltd.	1.14B	-0.52%	17,717	288.81M
+384	PENG	Penguin Solutions, Inc.	1.14B	-4.08%	1,245,233	1.37B
+385	CTS	CTS Corporation	1.13B	-0.81%	50,688	520.94M
+386	PRO	PROS Holdings, Inc.	1.11B	-0.07%	512,765	342.71M
+387	SEMR	Semrush Holdings, Inc.	1.09B	-0.20%	396,902	413.96M
+388	CSIQ	Canadian Solar Inc.	1.08B	12.39%	1,411,747	5.92B
+389	GCT	GigaCloud Technology Inc.	1.08B	-2.96%	194,405	1.19B
+390	NTGR	NETGEAR, Inc.	1.06B	10.95%	656,818	697.87M
+391	MGIC	Magic Software Enterprises Ltd.	1.04B	3.19%	22,615	584.53M
+392	YEXT	Yext, Inc.	1.04B	-0.47%	159,973	449.66M
+393	PDFS	PDF Solutions, Inc.	1.04B	0.58%	120,830	196.00M
+394	IIIV	i3 Verticals, Inc.	1.03B	0.98%	27,924	248.27M
+395	YB	Yuanbao Inc.	1.02B	10.61%	28,189	529.82M
+396	SSYS	Stratasys Ltd.	970.06M	-0.78%	245,091	564.50M
+397	INDI	indie Semiconductor, Inc.	961.97M	-1.98%	1,061,370	217.69M
+398	DAKT	Daktronics, Inc.	955.08M	-1.35%	119,003	749.36M
+399	COHU	Cohu, Inc.	954.17M	2.77%	441,362	393.94M
+400	SKYT	SkyWater Technology, Inc.	922.57M	-0.83%	402,838	289.66M
+401	SCSC	ScanSource, Inc.	904.05M	-1.88%	36,758	3.04B
+402	GILT	Gilat Satellite Networks Ltd.	900.21M	-2.44%	474,656	349.75M
+403	WOLF	Wolfspeed, Inc.	888.92M	13.31%	7,043,178	757.60M
+404	AEVA	Aeva Technologies, Inc.	888.29M	-1.31%	819,323	13.83M
+405	EXOD	Exodus Movement, Inc.	872.09M	-0.23%	53,076	126.73M
+406	IBTA	Ibotta, Inc.	869.29M	0.62%	69,278	367.60M
+407	BKKT	Bakkt Holdings, Inc.	850.49M	-7.44%	2,082,601	3.78B
+408	BLND	Blend Labs, Inc.	847.99M	-1.51%	1,006,164	167.78M
+409	AOSL	Alpha and Omega Semiconductor Limited	827.93M	-1.24%	40,100	696.16M
+410	CRSR	Corsair Gaming, Inc.	826.03M	-3.35%	224,165	1.41B
+411	VTEX	VTEX	825.20M	-0.33%	227,850	230.50M
+412	POET	POET Technologies Inc.	821.93M	-1.74%	22,320,026	467.95K
+413	ZEPP	Zepp Health Corporation	808.82M	-0.90%	41,046	199.95M
+414	ALNT	Allient Inc.	804.13M	6.58%	231,482	519.60M
+415	DCBO	Docebo Inc.	794.55M	-0.61%	9,784	230.50M
+416	ARQQ	Arqit Quantum Inc.	790.30M	-4.67%	455,508	241.00K
+417	CTLP	Cantaloupe, Inc.	781.74M	-0.05%	254,010	302.55M
+418	SMWB	Similarweb Ltd.	763.38M	1.18%	137,038	268.35M
+419	AEHR	Aehr Test Systems, Inc.	760.67M	-1.93%	868,515	56.82M
+420	LAES	SEALSQ Corp	757.48M	18.81%	65,366,198	10.98M
+421	PSFE	Paysafe Limited	736.17M	-0.08%	91,251	1.68B
+422	IMOS	ChipMOS TECHNOLOGIES INC.	733.97M	0.69%	6,464	777.45M
+423	RDVT	Red Violet, Inc.	732.43M	0.48%	9,894	82.40M
+424	RSKD	Riskified Ltd.	732.43M	0.21%	98,380	335.83M
+425	CEVA	CEVA, Inc.	727.93M	4.67%	165,974	106.35M
+426	APPS	Digital Turbine, Inc.	721.78M	-2.49%	1,319,249	503.44M
+427	ADTN	ADTRAN Holdings, Inc.	719.71M	-0.77%	430,610	983.37M
+428	SABR	Sabre Corporation	714.07M	-	1,074,254	3.01B
+429	GDYN	Grid Dynamics Holdings, Inc.	702.76M	-	242,561	389.23M
+430	ITRN	Ituran Location and Control Ltd.	702.44M	-0.62%	23,850	339.61M
+431	SPT	Sprout Social, Inc.	695.20M	1.11%	588,127	430.80M
+432	AIOT	PowerFleet, Inc.	681.10M	-1.06%	429,694	391.21M
+433	ICHR	Ichor Holdings, Ltd.	673.85M	0.10%	229,323	929.18M
+434	RBBN	Ribbon Communications Inc.	661.40M	-0.66%	190,742	863.46M
+435	LYTS	LSI Industries Inc.	654.65M	0.32%	49,109	573.38M
+436	XNET	Xunlei Limited	631.84M	-4.27%	487,680	355.83M
+437	PRTH	Priority Technology Holdings, Inc.	625.36M	7.63%	635,081	918.56M
+438	CGNT	Cognyte Software Ltd.	617.33M	-0.82%	65,397	376.57M
+439	OSPN	OneSpan Inc.	600.93M	-	73,301	240.62M
+440	CLMB	Climb Global Solutions, Inc.	599.66M	-3.29%	25,508	578.44M
+441	DOMO	Domo, Inc.	592.49M	-2.51%	228,351	318.36M
+442	AMBQ	Ambiq Micro, Inc.	591.00M	-4.20%	38,563	74.21M
+443	DJCO	Daily Journal Corporation	590.17M	-2.29%	85,827	79.16M
+444	CINT	CI&T Inc.	589.68M	0.22%	103,093	452.83M
+445	AIP	Arteris, Inc.	573.21M	-0.37%	294,809	63.24M
+446	TSSI	TSS, Inc.	567.85M	-1.96%	1,051,983	263.02M
+447	CAN	Canaan Inc.	567.49M	-5.47%	35,418,059	345.36M
+448	BLZE	Backblaze, Inc.	559.55M	-3.03%	176,624	137.29M
+449	HKD	AMTD Digital Inc.	556.27M	-	67,330	20.45M
+450	GRRR	Gorilla Technology Group Inc.	550.45M	-5.04%	1,109,719	93.33M
+451	DSP	Viant Technology Inc.	544.53M	-1.59%	83,677	318.47M
+452	TLS	Telos Corporation	536.55M	-0.40%	202,695	116.74M
+453	BZAI	Blaize Holdings, Inc.	532.60M	-2.63%	1,191,900	3.77M
+454	HCKT	The Hackett Group, Inc.	520.91M	-1.02%	43,906	309.27M
+455	KOPN	Kopin Corporation	512.37M	-7.72%	2,983,101	46.96M
+456	IBEX	IBEX Limited	508.37M	1.89%	81,222	558.27M
+457	CCSI	Consensus Cloud Solutions, Inc.	502.13M	-0.82%	18,071	349.60M
+458	CLFD	Clearfield, Inc.	502.13M	1.25%	24,827	179.32M
+459	CRNC	Cerence Inc.	500.34M	-3.43%	1,377,112	245.95M
+460	BAND	Bandwidth Inc.	487.83M	0.09%	64,666	758.11M
+461	DAVA	Endava plc	487.80M	0.45%	365,289	1.06B
+462	ALLT	Allot Ltd.	486.88M	-5.93%	328,368	95.34M
+463	LZMH	LZ Technology Holdings Limited	479.95M	-0.26%	162,404	112.73M
+464	UMAC	Unusual Machines, Inc.	476.84M	-1.98%	2,062,333	7.70M
+465	DVLT	Datavault AI Inc.	459.63M	3.80%	34,272,079	4.44M
+466	XRX	Xerox Holdings Corporation	442.92M	-0.85%	1,555,620	6.17B
+467	DFDV	DeFi Development Corp.	442.81M	-0.63%	1,443,471	3.52M
+468	IMXI	International Money Express, Inc.	438.88M	-0.71%	168,521	642.15M
+469	VPG	Vishay Precision Group, Inc.	429.98M	1.09%	15,006	295.28M
+470	CNDT	Conduent Incorporated	428.11M	-2.17%	429,419	3.11B
+471	MITK	Mitek Systems, Inc.	425.43M	-0.21%	46,219	178.13M
+472	TTGT	TechTarget, Inc.	425.36M	1.02%	165,342	387.10M
+473	RPAY	Repay Holdings Corporation	419.86M	-0.51%	156,677	310.37M
+474	RMNI	Rimini Street, Inc.	415.53M	-0.98%	84,036	427.20M
+475	DDD	3D Systems Corporation	414.26M	-	2,590,207	413.34M
+476	PDYN	Palladyne AI Corp.	411.94M	4.91%	2,436,641	4.36M
+477	MVIS	MicroVision, Inc.	410.82M	-0.36%	3,299,265	2.58M
+478	CMRC	Commerce.com, Inc.	392.37M	1.25%	201,448	337.54M
+479	MLAB	Mesa Laboratories, Inc.	388.84M	-0.10%	33,369	242.35M
+480	LAW	CS Disco, Inc.	384.96M	0.73%	30,501	148.02M
+481	PUBM	PubMatic, Inc.	384.07M	-5.51%	359,966	292.21M
+482	NNDM	Nano Dimension Ltd.	378.86M	1.46%	2,802,267	69.66M
+483	ATGL	Alpha Technology Group Limited	378.72M	2.24%	814	1.21M
+484	LPTH	LightPath Technologies, Inc.	377.91M	-2.65%	447,955	37.20M
+485	FEIM	Frequency Electronics, Inc.	375.79M	-1.09%	61,413	68.55M
+486	GPRO	GoPro, Inc.	374.89M	7.73%	8,864,145	746.73M
+487	MTLS	Materialise NV	363.26M	1.49%	71,786	311.85M
+488	API	Agora, Inc.	359.27M	-2.46%	187,683	133.55M
+489	VERI	Veritone, Inc.	350.86M	-0.50%	1,604,493	90.90M
+490	RXT	Rackspace Technology, Inc.	350.66M	-2.33%	190,704	2.69B
+491	EGAN	eGain Corporation	347.93M	0.62%	224,911	88.43M
+492	ALTS	ALT5 Sigma Corporation	347.35M	-0.36%	4,408,042	22.26M
+493	LSAK	Lesaka Technologies, Inc.	343.94M	0.48%	44,247	659.70M
+494	NVEC	NVE Corporation	331.10M	1.05%	7,726	25.20M
+495	PLTS	Platinum Analytics Cayman Limited	310.78M	-	1,184,160	1.77M
+496	AZ	A2Z Cust2Mate Solutions Corp.	308.42M	-1.86%	142,462	7.49M
+497	OOMA	Ooma, Inc.	308.35M	0.27%	37,142	261.62M
+498	XPER	Xperi Inc.	306.24M	-0.30%	126,920	475.22M
+499	PAYS	Paysign, Inc.	305.48M	-0.71%	156,143	68.54M
+500	TBCH	Turtle Beach Corporation	297.69M	-2.15%	20,614	361.12M
+501	ALMU	Aeluma, Inc.	295.56M	-5.94%	222,169	4.67M
+502	VUZI	Vuzix Corporation	295.06M	-6.03%	1,552,379	5.53M
+503	OCFT	OneConnect Financial Technology Co., Ltd.	293.19M	0.23%	7,640	228.02M
+504	BKTI	BK Technologies Corporation	290.11M	-1.31%	11,919	78.33M
+505	AVNW	Aviat Networks, Inc.	287.28M	-0.27%	15,573	434.61M
+506	UIS	Unisys Corporation	283.75M	4.74%	696,160	1.96B
+507	ARBE	Arbe Robotics Ltd.	282.53M	-3.35%	4,961,900	536.00K
+508	TRAK	ReposiTrak, Inc.	280.84M	3.43%	38,395	22.61M
+509	AUDC	AudioCodes Ltd.	276.45M	-0.15%	34,890	243.25M
+510	SMRT	SmartRent, Inc.	275.52M	-2.98%	374,887	155.53M
+511	AMBR	Amber International Holding Limited	267.93M	-4.67%	39,544	5.04M
+512	III	Information Services Group, Inc.	262.67M	-3.88%	138,194	240.20M
+513	EGHT	8x8, Inc.	262.51M	0.26%	168,783	718.28M
+514	MEI	Methode Electronics, Inc.	258.14M	-1.61%	124,309	1.03B
+515	MRAM	Everspin Technologies, Inc.	257.47M	-0.87%	94,647	51.68M
+516	REKR	Rekor Systems, Inc.	252.70M	0.75%	5,215,189	45.38M
+517	TOYO	TOYO Co., Ltd.	248.92M	3.07%	40,992	177.98M
+518	INSG	Inseego Corp.	240.84M	-1.36%	82,462	174.02M
+519	ONTF	ON24, Inc.	235.65M	0.36%	28,399	143.07M
+520	IMMR	Immersion Corporation	229.37M	-1.53%	140,374	163.13M
+521	KLTR	Kaltura, Inc.	228.65M	-1.33%	40,675	181.35M
+522	ASUR	Asure Software, Inc.	227.90M	-0.48%	26,259	125.07M
+523	AXTI	AXT, Inc.	225.93M	-3.77%	488,527	86.08M
+524	NRDY	Nerdy, Inc.	224.82M	-3.97%	199,468	178.38M
+525	CHOW	ChowChow Cloud International Holdings Limited	221.81M	-3.40%	597,080	23.41M
+526	CRNT	Ceragon Networks Ltd.	217.98M	0.21%	185,536	380.52M
+527	KULR	KULR Technology Group, Inc.	210.36M	2.20%	2,429,307	12.98M
+528	TCX	Tucows Inc.	209.49M	0.37%	3,175	378.47M
+529	CCRD	CoreCard Corporation	208.60M	0.37%	8,014	64.81M
+530	DMRC	Digimarc Corporation	207.11M	-0.16%	24,658	35.48M
+531	LTRX	Lantronix, Inc.	206.57M	5.20%	397,609	122.92M
+532	YMT	Yimutian Inc.	203.59M	1.71%	17,058	21.55M
+533	PERF	Perfect Corp.	201.66M	-1.49%	100,334	64.37M
+534	MAPS	WM Technology, Inc.	198.38M	1.75%	776,030	183.68M
+535	HIT	Health In Tech, Inc.	194.83M	-1.00%	123,632	26.69M
+536	ZENA	ZenaTech, Inc.	191.98M	-0.72%	648,659	3.21M
+537	SVCO	Silvaco Group, Inc.	189.13M	3.06%	48,091	54.97M
+538	MRT	Marti Technologies, Inc.	188.28M	-0.61%	36,984	24.58M
+539	VLN	Valens Semiconductor Ltd.	187.54M	-3.68%	761,938	66.59M
+540	AISP	Airship AI Holdings, Inc.	187.31M	-3.61%	737,842	13.72M
+541	TYGO	Tigo Energy, Inc.	187.03M	3.83%	266,070	74.41M
+542	AEYE	AudioEye, Inc.	181.90M	0.55%	26,757	38.24M
+543	TTEC	TTEC Holdings, Inc.	181.74M	-2.60%	145,944	2.14B
+544	RELL	Richardson Electronics, Ltd.	176.09M	14.51%	676,604	209.79M
+545	DUOT	Duos Technologies Group, Inc.	171.74M	1.80%	112,720	15.39M
+546	ARAI	Arrive AI Inc.	171.73M	19.27%	880,710	90.73K
+547	SANG	Sangoma Technologies Corporation	169.59M	-2.02%	2,943	236.69M
+548	MPTI	M-tron Industries, Inc.	167.36M	2.97%	21,990	52.03M
+549	LAWR	Robot Consulting Co., Ltd.	165.53M	12.50%	2,357,871	4.51M
+550	QMCO	Quantum Corporation	165.29M	-4.10%	1,078,225	266.08M
+551	EXFY	Expensify, Inc.	157.97M	-1.45%	211,982	144.25M
+552	SSTI	SoundThinking, Inc.	154.13M	0.42%	15,893	103.90M
+553	ATOM	Atomera Incorporated	153.95M	-2.20%	117,724	49.00K
+554	ILLR	Triller Group Inc.	153.08M	-3.03%	38,108	45.24M
+555	SPWR	Complete Solaria, Inc.	147.10M	-1.12%	863,940	244.47M
+556	ASYS	Amtech Systems, Inc.	144.28M	3.17%	220,045	83.63M
+557	GSIT	GSI Technology, Inc.	141.96M	-2.59%	106,854	22.13M
+558	RCT	RedCloud Holdings plc	137.80M	13.59%	783,841	46.50M
+559	WRAP	Wrap Technologies, Inc.	137.72M	-1.09%	67,603	3.24M
+560	SQNS	Sequans Communications S.A.	133.36M	-1.43%	194,799	37.33M
+561	NA	Nano Labs Ltd	132.86M	-2.59%	65,270	3.37M
+562	OSS	One Stop Systems, Inc.	132.21M	4.15%	608,623	55.21M
+563	HPAI	Helport AI Limited	128.11M	-	5,827	31.48M
+564	GAUZ	Gauzy Ltd.	128.02M	-2.15%	6,476	96.81M
+565	LIDR	AEye, Inc.	127.82M	3.90%	2,979,976	236.00K
+566	STEC	Santech Holdings Limited	121.80M	1.05%	33,733	10.67M
+567	CSPI	CSP Inc.	119.52M	-1.54%	936	57.30M
+568	FTCI	FTC Solar, Inc.	116.25M	-1.45%	13,081	64.13M
+569	MLGO	MicroAlgo Inc.	113.25M	-1.05%	116,537	61.30M
+570	LINK	Interlink Electronics, Inc.	113.04M	-1.12%	43,301	11.74M
+571	MX	Magnachip Semiconductor Corporation	112.98M	-0.16%	72,270	234.24M
+572	LHSW	Lianhe Sowell International Group Ltd	111.28M	-2.28%	314,194	36.54M
+573	ICG	Intchains Group Limited	109.66M	-0.26%	69,785	43.28M
+574	RSSS	Research Solutions, Inc.	109.62M	-1.45%	29,716	49.06M
+575	WBX	Wallbox N.V.	109.07M	4.01%	45,403	173.79M
+576	ALAR	Alarum Technologies Ltd.	106.91M	-0.13%	11,999	30.49M
+577	DHX	DHI Group, Inc.	105.78M	-3.89%	221,305	134.40M
+578	QUIK	QuickLogic Corporation	103.98M	-3.21%	51,459	18.36M
+579	SILC	Silicom Ltd.	103.68M	3.76%	5,077	58.65M
+580	IDN	Intellicheck, Inc.	100.19M	-0.40%	100,218	20.66M
+581	GNSS	Genasys Inc.	99.57M	-1.56%	36,024	30.47M
+582	RDZN	Roadzen, Inc.	98.83M	-2.99%	390,179	46.23M
+583	CTM	Castellum, Inc.	98.74M	-0.48%	1,154,678	47.60M
+584	OCC	Optical Cable Corporation	98.55M	12.79%	136,340	72.69M
+585	INTT	inTEST Corporation	95.87M	0.64%	18,599	121.64M
+586	SOL	Emeren Group Ltd	95.74M	-0.25%	71,769	68.45M
+587	PSQH	PSQ Holdings, Inc.	95.50M	-1.89%	387,073	27.58M
+588	CMTL	Comtech Telecommunications Corp.	90.54M	5.84%	82,347	495.35M
+589	AMPG	AmpliTech Group, Inc.	89.91M	1.16%	354,280	19.31M
+590	XBP	XBP Global Holdings, Inc.	84.38M	0.64%	84,261	148.33M
+591	YIBO	Planet Image International Limited	84.11M	2.16%	4,718	147.07M
+592	GCTS	GCT Semiconductor Holding, Inc.	84.07M	-1.63%	109,119	6.07M
+593	DAIC	CID HoldCo, Inc.	84.02M	1.33%	8,630	446.61K
+594	KNRX	Knorex Ltd.	83.66M	-2.18%	50,680	10.82M
+595	UAVS	AgEagle Aerial Systems, Inc.	82.36M	-1.22%	2,942,756	13.95M
+596	FATN	FatPipe, Inc.	80.33M	-7.78%	65,006	16.47M
+597	MIND	MIND Technology, Inc.	80.17M	-0.30%	107,252	48.61M
+598	PXLW	Pixelworks, Inc.	79.98M	5.27%	372,311	33.96M
+599	ALOT	AstroNova, Inc.	78.27M	-1.16%	423	151.59M
+600	MGRT	Mega Fortune Company Limited	76.86M	16.46%	123,603	6.77M
+601	ZEO	Zeo Energy Corp.	75.88M	2.22%	36,072	65.19M
+602	TDTH	Trident Digital Tech Holdings Ltd	75.50M	-0.67%	238,335	123.21K
+603	ELTK	Eltek Ltd.	74.90M	-1.36%	1,917	49.56M
+604	VHC	VirnetX Holding Corporation	74.53M	5.50%	1,889	50.00K
+605	NUAI	New Era Energy & Digital, Inc.	73.62M	68.18%	48,749,235	718.76K
+606	OPTX	Syntec Optics Holdings, Inc.	73.47M	11.80%	219,206	28.82M
+607	ZENV	Zenvia Inc.	73.01M	-1.49%	3,191	201.43M
+608	NOTE	FiscalNote Holdings, Inc.	72.40M	-4.73%	219,702	109.68M
+609	HOLO	MicroCloud Hologram Inc.	71.96M	-2.37%	720,226	44.84M
+610	ODYS	Odysight.ai Inc.	71.04M	-	8,848	5.02M
+611	VTSI	VirTra, Inc.	70.09M	-0.16%	31,178	27.07M
+612	UPLD	Upland Software, Inc.	69.92M	5.19%	79,244	251.76M
+613	LPSN	LivePerson, Inc.	69.27M	-15.29%	9,654,982	271.75M
+614	KPLT	Katapult Holdings, Inc.	69.07M	3.10%	57,840	267.10M
+615	NXTT	Next Technology Holding Inc.	68.80M	-4.52%	43,732	3.59M
+616	SOTK	Sono-Tek Corporation	68.34M	-2.14%	4,482	20.61M
+617	ACFN	Acorn Energy, Inc.	67.61M	-1.13%	1,677	13.20M
+618	ATHR	Aether Holdings, Inc.	67.53M	4.85%	7,562	1.39M
+619	NEON	Neonode Inc.	63.60M	-1.56%	181,005	2.61M
+620	REFR	Research Frontiers Incorporated	63.26M	-	44,074	1.22M
+621	DSWL	Deswell Industries, Inc.	62.31M	-1.01%	4,612	67.61M
+622	UEIC	Universal Electronics Inc.	62.15M	-	16,816	402.52M
+623	MFI	mF International Limited	61.88M	-1.43%	6,396	3.65M
+624	PHUN	Phunware, Inc.	61.37M	1.00%	155,932	2.40M
+625	YXT	YXT.COM Group Holding Limited	60.89M	-1.92%	133,134	44.44M
+626	WCT	Wellchange Holdings Company Limited	60.63M	4.11%	366,281	2.31M
+627	MAXN	Maxeon Solar Technologies, Ltd.	60.25M	1.08%	56,667	176.41M
+628	MCRP	Micropolis Holding Company	59.96M	22.92%	973,107	35.41K
+629	SNCR	Synchronoss Technologies, Inc.	59.86M	-1.94%	17,478	171.87M
+630	BEEM	Beam Global	58.66M	-0.73%	99,974	33.36M
+631	NUKK	Nukkleus Inc.	58.00M	2.50%	495,638	5.91M
+632	HKIT	Hitek Global Inc.	56.42M	1.89%	16,436	2.90M
+633	GMM	Global Mofy AI Limited	56.39M	-1.03%	13,836	48.17M
+634	SMXT	SolarMax Technology, Inc.	56.20M	1.47%	78,502	26.58M
+635	TACT	TransAct Technologies Incorporated	54.95M	-1.71%	27,973	47.95M
+636	XTKG	X3 Holdings Co., Ltd.	54.77M	-2.65%	153,603	9.60M
+637	WKEY	WISeKey International Holding AG	54.61M	9.33%	223,511	11.99M
+638	SPRU	Spruce Power Holding Corporation	54.57M	6.99%	34,168	98.40M
+639	CPSH	CPS Technologies Corporation	53.89M	4.80%	136,865	25.76M
+640	INUV	Inuvo, Inc.	53.42M	0.27%	58,744	97.94M
+641	NTWK	NetSol Technologies, Inc.	53.39M	-2.58%	46,722	66.09M
+642	WYY	WidePoint Corporation	53.23M	-1.23%	9,347	144.42M
+643	AWRE	Aware, Inc.	52.65M	0.48%	5,478	16.15M
+644	MOBX	Mobix Labs, Inc.	52.42M	2.14%	821,814	10.98M
+645	FKWL	Franklin Wireless Corp.	52.20M	-1.56%	23,531	46.09M
+646	BTCM	BIT Mining Limited	51.42M	-3.29%	296,426	24.58M
+647	JG	Aurora Mobile Limited	51.22M	-1.73%	3,134	49.00M
+648	AIRG	Airgain, Inc.	50.35M	0.48%	26,371	56.82M
+649	VVPR	VivoPower International PLC	49.55M	-3.73%	279,471	79.00K
+650	INLX	Intellinetics, Inc.	49.27M	-	2,292	17.13M
+651	KOSS	Koss Corporation	46.81M	-0.20%	33,454	12.62M
+652	AMOD	Alpha Modus Holdings, Inc.	46.16M	-1.79%	32,151	-
+653	MOGO	Mogo Inc.	45.97M	-1.57%	115,786	30.27M
+654	BMR	Beamr Imaging Ltd.	45.19M	-2.02%	123,223	3.13M
+655	JFU	9F Inc.	43.80M	34.78%	1,197,773	44.57M
+656	TURB	Turbo Energy, S.A.	43.74M	-1.00%	40,882	9.75M
+657	WETO	Webus International Limited	43.04M	-6.76%	11,555	5.35M
+658	CYN	Cyngn Inc.	41.88M	-0.67%	156,540	434.84K
+659	AIFF	Firefly Neuroscience, Inc.	40.21M	-1.97%	112,210	428.00K
+660	VEEA	Veea Inc.	40.20M	-2.29%	107,268	171.35K
+661	TGHL	The Growhub Limited	39.47M	-3.11%	27,338	173.67K
+662	CISO	CISO Global Inc.	39.41M	-0.43%	415,666	28.79M
+663	USIO	Usio, Inc.	39.21M	2.77%	56,544	83.85M
+664	BLIV	BeLive Holdings	38.35M	-7.11%	-	1.13M
+665	UBXG	U-BX Technology Ltd.	38.24M	-0.27%	65,433	39.60M
+666	AXIL	AXIL Brands, Inc.	36.55M	-0.18%	6,048	27.26M
+667	KTCC	Key Tronic Corporation	36.09M	-1.47%	4,558	467.87M
+668	AUID	authID Inc.	36.03M	1.52%	28,582	2.19M
+669	INTZ	Intrusion Inc.	35.42M	2.30%	78,066	6.83M
+670	VRAR	The Glimpse Group, Inc.	34.34M	1.24%	41,481	10.53M
+671	LGL	The LGL Group, Inc.	34.02M	-2.76%	1,438	4.18M
+672	BLBX	Blackboxstocks Inc.	33.16M	-1.02%	337,253	2.34M
+673	SELX	Semilux International Ltd.	33.08M	-2.64%	596	1.04M
+674	ZSPC	zSpace, Inc.	33.05M	28.50%	7,369,481	36.97M
+675	EBON	Ebang International Holdings Inc.	32.65M	-0.80%	8,249	7.34M
+676	DAIO	Data I/O Corporation	31.45M	1.21%	8,571	22.73M
+677	TRT	Trio-Tech International	30.06M	4.11%	19,586	36.47M
+678	BOSC	B.O.S. Better Online Solutions Ltd.	29.93M	2.98%	66,765	46.77M
+679	DTST	Data Storage Corporation	29.92M	-1.67%	31,663	25.46M
+680	NVNI	Nvni Group Limited	29.89M	-3.01%	145,886	31.25M
+681	FCUV	Focus Universal Inc.	28.82M	1.33%	7,836	432.98K
+682	FOXX	Foxx Development Holdings Inc.	28.41M	-0.24%	2,454	53.87M
+683	IZM	ICZOOM Group Inc.	28.04M	-0.42%	5,628	180.55M
+684	BTCT	BTC Digital Ltd.	27.99M	-1.64%	264,248	11.68M
+685	CREX	Creative Realities, Inc.	27.98M	5.56%	23,526	48.22M
+686	NTCL	NetClass Technology Inc	27.74M	-	13,592	9.99M
+687	CLPS	CLPS Incorporation	27.73M	-2.87%	2,702	153.82M
+688	SAGT	Sagtec Global Limited	26.31M	-1.25%	20,863	19.04M
+689	SOPA	Society Pass Incorporated	25.77M	2.43%	730,789	7.52M
+690	WTO	UTime Limited	24.97M	-1.24%	13,884	34.59M
+691	CMBM	Cambium Networks Corporation	24.83M	-1.77%	102,982	172.22M
+692	TAOX	TAO Synergies Inc.	24.83M	-6.93%	137,360	3.96K
+693	NXPL	NextPlat Corp	23.36M	1.02%	15,564	58.77M
+694	CXAI	CXApp Inc.	23.17M	6.47%	1,947,815	6.01M
+695	UTSI	UTStarcom Holdings Corp.	23.11M	-	114	9.79M
+696	MNDO	MIND C.T.I. Ltd	22.20M	0.01%	37,002	20.16M
+697	BNAI	Brand Engagement Network, Inc.	22.14M	-11.92%	2,845,789	60.00K
+698	RYDE	Ryde Group Ltd	21.86M	8.89%	874,769	6.56M
+699	MTC	MMTec, Inc.	21.39M	-0.79%	38,435	2.68M
+700	HTCR	HeartCore Enterprises, Inc.	20.74M	2.93%	174,445	29.63M
+701	LEDS	SemiLEDs Corporation	20.60M	-1.38%	15,464	31.11M
+702	RMSG	Real Messenger Corporation	20.49M	-2.00%	3,766	-
+703	PN	Skycorp Solar Group Ltd	19.98M	6.03%	82,656	51.56M
+704	MSAI	MultiSensor AI Holdings, Inc.	19.97M	-6.67%	326,291	5.59M
+705	IPM	Intelligent Protection Management Corp.	19.12M	-1.43%	42,533	11.80M
+706	SMSI	Smith Micro Software, Inc.	18.24M	-5.35%	150,884	18.66M
+707	SAIH	SAIHEAT Limited	18.06M	2.31%	25,111	5.54M
+708	BLIN	Bridgeline Digital, Inc.	17.44M	-2.04%	9,210	15.38M
+709	BNZI	Banzai International, Inc.	17.42M	0.53%	288,844	9.02M
+710	MTEK	Maris-Tech Ltd.	16.82M	-0.95%	59,081	3.38M
+711	DTSS	Datasea Inc.	16.60M	-	10,656	71.62M
+712	ELSE	Electro-Sensors, Inc.	16.44M	-0.03%	2,379	9.55M
+713	HUBC	HUB Cyber Security Ltd.	16.03M	-1.54%	472,560	29.56M
+714	AMST	Amesite Inc.	15.78M	-1.93%	13,565	110.46K
+715	AIXI	Xiao-I Corporation	15.34M	3.47%	204,780	70.31M
+716	CYCU	Cycurion, Inc.	15.30M	-9.84%	7,372,586	16.29M
+717	TAIT	Taitron Components Incorporated	15.24M	-1.52%	12,491	4.20M
+718	FRGT	Freight Technologies, Inc.	13.90M	-0.05%	15,943	12.69M
+719	SVRE	SaverOne 2014 Ltd.	13.62M	-0.68%	25,430	580.54K
+720	MYSE	Myseum, Inc.	13.39M	-1.85%	61,689	315.00
+721	ORKT	Orangekloud Technology Inc.	13.37M	4.09%	16,658	2.96M
+722	AGMH	AGM Group Holdings Inc.	13.25M	-1.18%	29,085	32.04M
+723	JZ	Jianzhi Education Technology Group Company Limited	12.90M	0.61%	753	34.09M
+724	ARBB	ARB IOT Group Limited	12.87M	-1.62%	3,077	24.43M
+725	BIYA	Baiya International Group Inc.	12.80M	-1.25%	256,561	13.28M
+726	WATT	Energous Corporation	12.63M	-3.02%	14,456	1.98M
+727	LGCL	Lucas GC Limited	12.56M	-27.37%	14,046,487	145.69M
+728	SONM	Sonim Technologies, Inc.	12.52M	-3.07%	264,580	57.92M
+729	MSN	Emerson Radio Corp.	12.49M	-20.31%	1,921,934	10.26M
+730	RVYL	Ryvyl Inc.	12.43M	2.06%	2,031,729	48.90M
+731	GLE	Global Engine Group Holding Limited	12.37M	-1.95%	111,399	5.92M
+732	OLB	The OLB Group, Inc.	12.16M	-0.19%	39,786	10.41M
+733	CIIT	Tianci International, Inc.	11.57M	-12.08%	103,443	9.28M
+734	BOXL	Boxlight Corporation	11.41M	-3.72%	153,013	113.56M
+735	ASNS	Actelis Networks, Inc.	11.30M	-2.42%	1,909,778	5.27M
+736	SYNX	Silynxcom Ltd.	11.21M	2.42%	35,825	6.00M
+737	VS	Versus Systems Inc.	11.10M	4.88%	11,906	2.18M
+738	CLRO	ClearOne, Inc.	10.54M	3.41%	21,156	9.69M
+739	PRSO	Peraso Inc.	10.21M	19.71%	20,596,856	13.61M
+740	JTAI	Jet.AI Inc.	9.75M	2.05%	62,244	12.79M
+741	ELWS	Earlyworks Co., Ltd	9.50M	-1.25%	30,845	3.08M
+742	WLDS	Wearable Devices Ltd.	9.48M	3.62%	254,674	422.00K
+743	MITQ	Moving iMage Technologies, Inc.	9.24M	-1.99%	21,902	18.15M
+744	OST	Ostin Technology Group Co., Ltd.	9.03M	-	-	38.33M
+745	IFBD	Infobird Co., Ltd	8.76M	0.20%	3,031	4.86M
+746	SMTK	SmartKem, Inc.	8.68M	-	45,870	97.00K
+747	IDAI	T Stamp Inc.	8.66M	2.56%	392,198	3.37M
+748	ASTC	Astrotech Corporation	8.60M	2.80%	32,331	1.05M
+749	SCKT	Socket Mobile, Inc.	8.36M	1.39%	21,538	16.71M
+750	QH	Quhuo Limited	7.92M	3.25%	438,078	357.12M
+751	FEBO	Fenbo Holdings Limited	7.91M	-8.17%	5,189	17.11M
+752	ATCH	AtlasClear Holdings, Inc.	7.80M	37.63%	354,698,318	10.86M
+753	FTFT	Future FinTech Group Inc.	7.73M	-4.68%	71,551	2.37M
+754	ASTI	Ascent Solar Technologies, Inc.	7.65M	6.36%	126,032	41.14K
+755	YAAS	Youxin Technology Ltd	7.10M	4.65%	142,064	581.86K
+756	SGN	Signing Day Sports, Inc.	6.83M	-1.70%	84,810	391.13K
+757	QCLS	Q/C Technologies, Inc.	6.69M	-8.89%	598,560	-
+758	OBLG	Oblong, Inc.	6.28M	2.41%	25,912	2.36M
+759	MASK	3 E Network Technology Group Limited	6.28M	-3.06%	138,449	4.72M
+760	RIME	Algorhythm Holdings, Inc.	5.93M	-1.04%	8,318	23.34M
+761	SUNE	SUNation Energy Inc.	5.04M	0.68%	34,704	55.79M
+762	SOBR	SOBR Safe, Inc.	5.03M	0.88%	7,691	301.40K
+763	ULY	Urgent.ly Inc.	4.72M	-2.03%	87,701	131.24M
+764	TGL	Treasure Global Inc.	4.65M	-0.84%	637,668	1.47M
+765	AUUD	Auddia Inc.	4.44M	-1.55%	9,769	-
+766	TAOP	Taoping Inc.	4.35M	-1.23%	136,950	36.20M
+767	JDZG	JIADE Limited	4.31M	1.36%	45,270	2.57M
+768	MYSZ	My Size, Inc.	4.11M	0.06%	13,678	6.78M
+769	CETX	Cemtrex, Inc.	4.02M	-3.03%	80,163	76.10M
+770	IMTE	Integrated Media Technology Limited	3.88M	-2.59%	11,070	123.34K
+771	EPWK	EPWK Holdings Ltd.	2.84M	58.17%	661,119,233	20.16M
+Back to Top ↑
+Stock Analysis Pro
+Upgrade now for unlimited access to all data and tools.
+Market Newsletter
+Get a daily email with the top market news in bullet point format.
+Stock Screener
+Filter, sort and analyze all stocks to find your next investment.
+Watchlists
+Keep track of your favorite stocks in real-time.

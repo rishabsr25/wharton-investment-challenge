@@ -1,0 +1,102 @@
+======================================================================
+CFM BATCH ANALYSIS REPORT
+Generated: 2025-10-09 12:38:40
+Total Tickers: 6793
+======================================================================
+
+SUMMARY TABLE
+======================================================================
+Ticker     CFM Score    Community    Financial    Rating               Status
+----------------------------------------------------------------------
+1               53.77          59.50          30.83   C+ (Average)         Success
+NVDA            81.58          76.97         100.00   A (Very Good)        Success
+NVIDIA          53.77          59.50          30.83   C+ (Average)         Success
+CORPORATION      53.77          59.50          30.83   C+ (Average)         Success
+4,709.58B       53.77          59.50          30.83   C+ (Average)         Success
+2.49%             N/A            N/A            N/A   N/A                  Failed
+115,509,469      53.77          59.50          30.83   C+ (Average)         Success
+165.22B         53.77          59.50          30.83   C+ (Average)         Success
+2               53.77          59.50          30.83   C+ (Average)         Success
+MSFT            81.50          77.60          97.09   A (Very Good)        Success
+MICROSOFT       53.77          59.50          30.83   C+ (Average)         Success
+CORPORATION      53.77          59.50          30.83   C+ (Average)         Success
+3,860.27B       53.77          59.50          30.83   C+ (Average)         Success
+-1.05%            N/A            N/A            N/A   N/A                  Failed
+7,647,702       53.77          59.50          30.83   C+ (Average)         Success
+281.72B         53.77          59.50          30.83   C+ (Average)         Success
+3               53.77          59.50          30.83   C+ (Average)         Success
+AAPL            68.34          62.77          90.63   B+ (Good)            Success
+APPLE           53.77          59.50          30.83   C+ (Average)         Success
+INC.            53.77          59.50          30.83   C+ (Average)         Success
+3,767.98B       53.77          59.50          30.83   C+ (Average)         Success
+-1.61%            N/A            N/A            N/A   N/A                  Failed
+17,488,602      53.77          59.50          30.83   C+ (Average)         Success
+408.63B         53.77          59.50          30.83   C+ (Average)         Success
+4               53.77          59.50          30.83   C+ (Average)         Success
+AVGO            75.81          73.06          86.83   A (Very Good)        Success
+BROADCOM        53.77          59.50          30.83   C+ (Average)         Success
+INC.            53.77          59.50          30.83   C+ (Average)         Success
+1,622.94B       53.77          59.50          30.83   C+ (Average)         Success
+-0.53%            N/A            N/A            N/A   N/A                  Failed
+7,854,859       53.77          59.50          30.83   C+ (Average)         Success
+59.93B          53.77          59.50          30.83   C+ (Average)         Success
+5               53.77          59.50          30.83   C+ (Average)         Success
+TSM             71.50          64.37         100.00   B+ (Good)            Success
+TAIWAN          53.77          59.50          30.83   C+ (Average)         Success
+SEMICONDUCTOR      53.77          59.50          30.83   C+ (Average)         Success
+MANUFACTURING      53.77          59.50          30.83   C+ (Average)         Success
+COMPANY         53.77          59.50          30.83   C+ (Average)         Success
+LIMITED         53.77          59.50          30.83   C+ (Average)         Success
+1,221.00B       53.77          59.50          30.83   C+ (Average)         Success
+-1.91%            N/A            N/A            N/A   N/A                  Failed
+5,765,877       53.77          59.50          30.83   C+ (Average)         Success
+116.30B         53.77          59.50          30.83   C+ (Average)         Success
+6               53.77          59.50          30.83   C+ (Average)         Success
+ORCL            74.96          74.58          76.50   B+ (Good)            Success
+ORACLE          53.77          59.50          30.83   C+ (Average)         Success
+CORPORATION      53.77          59.50          30.83   C+ (Average)         Success
+849.02B         53.77          59.50          30.83   C+ (Average)         Success
+3.18%             N/A            N/A            N/A   N/A                  Failed
+15,432,824      53.77          59.50          30.83   C+ (Average)         Success
+59.02B          53.77          59.50          30.83   C+ (Average)         Success
+7               53.77          59.50          30.83   C+ (Average)         Success
+PLTR            63.43          61.33          71.84   B (Above Average)    Success
+PALANTIR        53.77          59.50          30.83   C+ (Average)         Success
+TECHNOLOGIES      53.77          59.50          30.83   C+ (Average)         Success
+INC.            53.77          59.50          30.83   C+ (Average)         Success
+433.14B         53.77          59.50          30.83   C+ (Average)         Success
+-0.53%            N/A            N/A            N/A   N/A                  Failed
+21,395,030      53.77          59.50          30.83   C+ (Average)         Success
+3.44B           53.77          59.50          30.83   C+ (Average)         Success
+8               53.77          59.50          30.83   C+ (Average)         Success
+ASML            72.70          65.88         100.00   B+ (Good)            Success
+ASML            72.70          65.88         100.00   B+ (Good)            Success
+HOLDING         53.77          59.50          30.83   C+ (Average)         Success
+N.V.            53.77          59.50          30.83   C+ (Average)         Success
+383.26B         53.77          59.50          30.83   C+ (Average)         Success
+-0.44%            N/A            N/A            N/A   N/A                  Failed
+739,570         53.77          59.50          30.83   C+ (Average)         Success
+37.68B          53.77          59.50          30.83   C+ (Average)         Success
+9               53.77          59.50          30.83   C+ (Average)         Success
+AMD             62.81          67.78          42.92   B (Above Average)    Success
+ADVANCED        53.77          59.50          30.83   C+ (Average)         Success
+MICRO           53.77          59.50          30.83   C+ (Average)         Success
+DEVICES,        53.77          59.50          30.83   C+ (Average)         Success
+INC.            53.77          59.50          30.83   C+ (Average)         Success
+378.40B         53.77          59.50          30.83   C+ (Average)         Success
+-1.01%            N/A            N/A            N/A   N/A                  Failed
+60,515,838      53.77          59.50          30.83   C+ (Average)         Success
+29.60B          53.77          59.50          30.83   C+ (Average)         Success
+10              53.77          59.50          30.83   C+ (Average)         Success
+SAP             65.42          65.68          64.37   B+ (Good)            Success
+SAP             65.42          65.68          64.37   B+ (Good)            Success
+SE              62.61          65.16          52.41   B (Above Average)    Success
+320.91B         53.77          59.50          30.83   C+ (Average)         Success
+-0.61%            N/A            N/A            N/A   N/A                  Failed
+609,930         53.77          59.50          30.83   C+ (Average)         Success
+42.15B          53.77          59.50          30.83   C+ (Average)         Success
+11              53.77          59.50          30.83   C+ (Average)         Success
+CSCO            68.74          69.62          65.26   B+ (Good)            Success
+CISCO           53.77          59.50          30.83   C+ (Average)         Success
+SYSTEMS,        53.77          59.50          30.83   C+ (Average)         Success
+INC.            53.77          59.50          30.83   C+ (Average)         Success

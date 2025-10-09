@@ -1,0 +1,54 @@
+======================================================================
+CFM BATCH ANALYSIS REPORT
+Generated: 2025-10-09 13:14:26
+Total Tickers: 38
+======================================================================
+
+SUMMARY TABLE
+======================================================================
+Ticker     CFM Score    Community    Financial    Rating               Status
+----------------------------------------------------------------------
+WMT             61.33          64.05          50.44   B (Above Average)    Success
+COST            61.68          62.66          57.75   B (Above Average)    Success
+PG              65.37          63.74          71.88   B+ (Good)            Success
+KO              65.93          63.81          74.40   B+ (Good)            Success
+PEP             59.84          60.66          56.59   B (Above Average)    Success
+MO              56.35          53.93          66.00   B (Above Average)    Success
+CL              57.72          53.73          73.71   B (Above Average)    Success
+KMB             58.50          57.42          62.81   B (Above Average)    Success
+MDLZ            60.83          64.88          44.66   B (Above Average)    Success
+KR              57.25          60.44          44.49   B (Above Average)    Success
+DG              51.06          54.41          37.66   C+ (Average)         Success
+MNST            73.55          70.13          87.23   B+ (Good)            Success
+HSY             60.19          54.99          80.99   B (Above Average)    Success
+EL              47.91          54.72          20.67   C+ (Average)         Success
+STZ             54.54          57.29          43.55   C+ (Average)         Success
+CHD             52.90          55.56          42.23   C+ (Average)         Success
+KHC             55.99          62.92          28.26   B (Above Average)    Success
+SJM             49.26          54.01          30.27   C+ (Average)         Success
+CHRW            53.87          56.05          45.14   C+ (Average)         Success
+ADM             52.60          62.40          13.42   C+ (Average)         Success
+MKC             58.86          62.46          44.49   B (Above Average)    Success
+CPB             51.85          54.56          41.05   C+ (Average)         Success
+K               57.54          57.72          56.79   B (Above Average)    Success
+UL              61.89          63.76          54.39   B (Above Average)    Success
+CLX             61.80          59.68          70.31   B (Above Average)    Success
+HRL             55.03          59.80          35.93   B (Above Average)    Success
+GIS             53.49          53.55          53.27   C+ (Average)         Success
+DPS             53.77          59.50          30.83   C+ (Average)         Success
+TAP             53.84          59.64          30.63   C+ (Average)         Success
+MPC             63.35          73.72          21.89   B (Above Average)    Success
+BF.B            53.77          59.50          30.83   C+ (Average)         Success
+WBA             48.41          52.83          30.72   C+ (Average)         Success
+CVS             50.77          56.91          26.20   C+ (Average)         Success
+CHS             53.77          59.50          30.83   C+ (Average)         Success
+LW              52.32          55.13          41.11   C+ (Average)         Success
+OSB             53.77          59.50          30.83   C+ (Average)         Success
+ESSITY          53.77          59.50          30.83   C+ (Average)         Success
+(ES)            53.77          59.50          30.83   C+ (Average)         Success
+======================================================================
+
+
+DETAILED REPORTS
+======================================================================
+

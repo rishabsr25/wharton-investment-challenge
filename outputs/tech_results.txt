@@ -1,0 +1,59 @@
+======================================================================
+CFM BATCH ANALYSIS REPORT
+Generated: 2025-10-09 12:47:04
+Total Tickers: 43
+======================================================================
+
+SUMMARY TABLE
+======================================================================
+Ticker     CFM Score    Community    Financial    Rating               Status
+----------------------------------------------------------------------
+NVDA            81.58          76.97         100.00   A (Very Good)        Success
+MSFT            81.50          77.60          97.09   A (Very Good)        Success
+AAPL            68.34          62.77          90.63   B+ (Good)            Success
+AVGO            75.81          73.06          86.83   A (Very Good)        Success
+TSM             71.50          64.37         100.00   B+ (Good)            Success
+ORCL            74.96          74.58          76.50   B+ (Good)            Success
+PLTR            63.43          61.33          71.84   B (Above Average)    Success
+ASML            72.70          65.88         100.00   B+ (Good)            Success
+AMD             62.81          67.78          42.92   B (Above Average)    Success
+SAP             65.42          65.68          64.37   B+ (Good)            Success
+GOOGL           75.89          71.16          94.83   A (Very Good)        Success
+META            77.48          71.85         100.00   A (Very Good)        Success
+AMZN            68.77          69.08          67.56   B+ (Good)            Success
+INTC            57.00          63.50          31.00   B (Above Average)    Success
+IBM             60.61          62.13          54.54   B (Above Average)    Success
+CRM             59.19          60.55          53.77   B (Above Average)    Success
+ADBE            65.55          58.88          92.25   B+ (Good)            Success
+NOW             70.78          72.39          64.34   B+ (Good)            Success
+SNOW            58.98          61.84          47.50   B (Above Average)    Success
+CRWD            67.99          73.11          47.50   B+ (Good)            Success
+OKTA            52.38          58.35          28.53   C+ (Average)         Success
+ZI              53.77          59.50          30.83   C+ (Average)         Success
+WORK            53.77          59.50          30.83   C+ (Average)         Success
+TWLO            58.76          68.17          21.09   B (Above Average)    Success
+SHOP            62.45          57.36          82.83   B (Above Average)    Success
+DDOG            67.88          74.58          41.08   B+ (Good)            Success
+FSLY            61.84          67.03          41.08   B (Above Average)    Success
+FTNT            77.84          74.46          91.36   A (Very Good)        Success
+PANW            67.63          70.44          56.36   B+ (Good)            Success
+VMW             53.77          59.50          30.83   C+ (Average)         Success
+VMW             53.77          59.50          30.83   C+ (Average)         Success
+DXC             59.86          67.83          28.00   B (Above Average)    Success
+HPQ             56.94          62.90          33.10   B (Above Average)    Success
+DELL            59.39          62.88          45.43   B (Above Average)    Success
+HP              61.83          65.73          46.22   B (Above Average)    Success
+NV              53.77          59.50          30.83   C+ (Average)         Success
+HP              61.83          65.73          46.22   B (Above Average)    Success
+NET             70.16          75.83          47.50   B+ (Good)            Success
+ZS              68.96          74.32          47.50   B+ (Good)            Success
+WDAY            61.64          67.88          36.69   B (Above Average)    Success
+VEEV            64.51          62.38          73.02   B (Above Average)    Success
+DOCU            61.52          65.47          45.71   B (Above Average)    Success
+SNOW            58.98          61.84          47.50   B (Above Average)    Success
+======================================================================
+
+
+DETAILED REPORTS
+======================================================================
+
