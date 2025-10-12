@@ -1,0 +1,681 @@
+
+======================================================================
+CFM BATCH ANALYSIS REPORT
+Generated: 2025-10-12 10:38:53
+Total Tickers Analyzed: 50
+Successful Analyses: 49
+Excluded/Failed: 1
+======================================================================
+
+SUMMARY TABLE
+======================================================================
+Ticker       CFM  Community  Financial   Type Rating                   
+----------------------------------------------------------------------
+MLI        70.40      65.01      91.94  STOCK A                        
+FIX        68.21      63.70      86.26  STOCK A-                       
+PHM        67.85      66.28      74.12  STOCK A-                       
+TREX       66.77      64.08      77.56  STOCK A-                       
+IBP        66.54      65.55      70.48  STOCK A-                       
+HWM        66.27      61.43      85.65  STOCK A-                       
+DY         66.07      65.81      67.12  STOCK A-                       
+AAON       65.78      65.01      68.83  STOCK A-                       
+MLM        65.37      67.56      56.62  STOCK A-                       
+PWR        65.30      67.62      55.99  STOCK A-                       
+WMS        65.06      62.16      76.63  STOCK A-                       
+FLR        65.01      66.75      58.08  STOCK A-                       
+NVR        64.39      61.66      75.31  STOCK B+                       
+CVCO       64.30      61.77      74.39  STOCK B+                       
+EME        64.18      59.81      81.67  STOCK B+                       
+AWI        63.95      56.73      92.80  STOCK B+                       
+URI        63.27      60.11      75.91  STOCK B+                       
+TOL        62.90      61.58      68.22  STOCK B+                       
+CAT        60.57      58.40      69.26  STOCK B+                       
+LEN        60.28      66.05      37.18  STOCK B+                       
+KBR        59.96      61.00      55.80  STOCK B                        
+GRBK       59.89      55.58      77.13  STOCK B                        
+CCS        59.88      66.15      34.77  STOCK B                        
+TMHC       59.58      59.58      59.58  STOCK B                        
+DHI        59.52      61.04      53.46  STOCK B                        
+GLDD       59.48      59.10      60.99  STOCK B                        
+ACM        59.35      61.76      49.67  STOCK B                        
+OC         59.05      60.81      52.01  STOCK B                        
+ROAD       58.67      60.26      52.31  STOCK B                        
+UFPI       58.02      63.01      38.08  STOCK B                        
+CMI        57.32      56.84      59.26  STOCK B                        
+DE         57.14      59.43      47.98  STOCK B                        
+LGIH       56.98      65.18      24.17  STOCK B                        
+NX         56.77      58.30      50.66  STOCK B                        
+VMC        56.74      57.54      53.54  STOCK B                        
+BXC        55.49      64.16      20.79  STOCK B                        
+SITE       55.44      61.27      32.16  STOCK B                        
+MAS        55.26      51.60      69.88  STOCK B                        
+KBH        54.87      58.69      39.63  STOCK B-                       
+TPC        54.79      55.67      51.25  STOCK B-                       
+MTZ        54.38      56.39      46.32  STOCK B-                       
+TTC        54.32      53.11      59.17  STOCK B-                       
+J          53.79      57.91      37.31  STOCK B-                       
+BLDR       53.26      55.38      44.77  STOCK B-                       
+MTH        52.02      53.54      45.96  STOCK B-                       
+HRI        51.74      56.02      34.63  STOCK B-                       
+SUM        50.18      54.08      34.58  STOCK B-                       
+AZEK       50.18      54.08      34.58  STOCK B-                       
+DOOR       50.18      54.08      34.58  STOCK B-                       
+
+======================================================================
+PORTFOLIO STATISTICS
+======================================================================
+CFM Scores:
+  Average: 59.73  |  Median: 59.52
+  Std Dev: 5.29   |  Range: 50.18 - 70.40
+
+Community Scores:
+  Average: 60.38  |  Median: 60.81
+  
+Financial Scores:
+  Average: 57.12  |  Median: 55.99
+
+Rating Distribution:
+  B                18 ( 36.7%)
+  A-               11 ( 22.4%)
+  B-               11 ( 22.4%)
+  B+                8 ( 16.3%)
+  A                 1 (  2.0%)
+
+======================================================================
+TOP 20 MTWB-ALIGNED INVESTMENTS
+======================================================================
+
+ 1. MLI    (STOCK) | CFM:  70.4 | Comm:  65.0 | Fin:  91.9
+    A (Very Good - High MTWB Fit)
+
+ 2. FIX    (STOCK) | CFM:  68.2 | Comm:  63.7 | Fin:  86.3
+    A- (Good - Above Average MTWB Fit)
+
+ 3. PHM    (STOCK) | CFM:  67.8 | Comm:  66.3 | Fin:  74.1
+    A- (Good - Above Average MTWB Fit)
+
+ 4. TREX   (STOCK) | CFM:  66.8 | Comm:  64.1 | Fin:  77.6
+    A- (Good - Above Average MTWB Fit)
+
+ 5. IBP    (STOCK) | CFM:  66.5 | Comm:  65.6 | Fin:  70.5
+    A- (Good - Above Average MTWB Fit)
+
+ 6. HWM    (STOCK) | CFM:  66.3 | Comm:  61.4 | Fin:  85.6
+    A- (Good - Above Average MTWB Fit)
+
+ 7. DY     (STOCK) | CFM:  66.1 | Comm:  65.8 | Fin:  67.1
+    A- (Good - Above Average MTWB Fit)
+
+ 8. AAON   (STOCK) | CFM:  65.8 | Comm:  65.0 | Fin:  68.8
+    A- (Good - Above Average MTWB Fit)
+
+ 9. MLM    (STOCK) | CFM:  65.4 | Comm:  67.6 | Fin:  56.6
+    A- (Good - Above Average MTWB Fit)
+
+10. PWR    (STOCK) | CFM:  65.3 | Comm:  67.6 | Fin:  56.0
+    A- (Good - Above Average MTWB Fit)
+
+11. WMS    (STOCK) | CFM:  65.1 | Comm:  62.2 | Fin:  76.6
+    A- (Good - Above Average MTWB Fit)
+
+12. FLR    (STOCK) | CFM:  65.0 | Comm:  66.7 | Fin:  58.1
+    A- (Good - Above Average MTWB Fit)
+
+13. NVR    (STOCK) | CFM:  64.4 | Comm:  61.7 | Fin:  75.3
+    B+ (Above Average - Moderate MTWB Fit)
+
+14. CVCO   (STOCK) | CFM:  64.3 | Comm:  61.8 | Fin:  74.4
+    B+ (Above Average - Moderate MTWB Fit)
+
+15. EME    (STOCK) | CFM:  64.2 | Comm:  59.8 | Fin:  81.7
+    B+ (Above Average - Moderate MTWB Fit)
+
+16. AWI    (STOCK) | CFM:  63.9 | Comm:  56.7 | Fin:  92.8
+    B+ (Above Average - Moderate MTWB Fit)
+
+17. URI    (STOCK) | CFM:  63.3 | Comm:  60.1 | Fin:  75.9
+    B+ (Above Average - Moderate MTWB Fit)
+
+18. TOL    (STOCK) | CFM:  62.9 | Comm:  61.6 | Fin:  68.2
+    B+ (Above Average - Moderate MTWB Fit)
+
+19. CAT    (STOCK) | CFM:  60.6 | Comm:  58.4 | Fin:  69.3
+    B+ (Above Average - Moderate MTWB Fit)
+
+20. LEN    (STOCK) | CFM:  60.3 | Comm:  66.0 | Fin:  37.2
+    B+ (Above Average - Moderate MTWB Fit)
+
+
+======================================================================
+EXCLUDED TICKERS (1)
+======================================================================
+  WHD      - Excluded industry or data unavailable
+
+======================================================================
+
+
+
+======================================================================
+DETAILED REPORTS - TOP 20
+======================================================================
+
+
+######################################################################
+#1: MLI (STOCK)
+######################################################################
+
+CFM: 70.40/100
+Community: 65.01/100 (80%)
+Financial: 91.94/100 (20%)
+Rating: A (Very Good - High MTWB Fit)
+
+COMPONENTS:
+  Modernization: 91.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 55.50
+  Community Readiness: 61.25
+
+FINANCIALS:
+  ROE: 26.12%
+  ROA: 15.97%
+  Profit Margin: 17.48%
+  Revenue Growth: 14.10%
+
+RECOMMENDATION: STRONG BUY
+
+======================================================================
+
+
+######################################################################
+#2: FIX (STOCK)
+######################################################################
+
+CFM: 68.21/100
+Community: 63.70/100 (80%)
+Financial: 86.26/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 78.83
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 57.95
+  Community Readiness: 65.70
+
+FINANCIALS:
+  ROE: 40.09%
+  ROA: 12.61%
+  Profit Margin: 9.01%
+  Revenue Growth: 20.10%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#3: PHM (STOCK)
+######################################################################
+
+CFM: 67.85/100
+Community: 66.28/100 (80%)
+Financial: 74.12/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 83.67
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 57.95
+  Community Readiness: 71.20
+
+FINANCIALS:
+  ROE: 23.05%
+  ROA: 12.95%
+  Profit Margin: 15.50%
+  Revenue Growth: -4.30%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#4: TREX (STOCK)
+######################################################################
+
+CFM: 66.77/100
+Community: 64.08/100 (80%)
+Financial: 77.56/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 90.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 55.50
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 19.81%
+  ROA: 11.30%
+  Profit Margin: 16.53%
+  Revenue Growth: 3.00%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#5: IBP (STOCK)
+######################################################################
+
+CFM: 66.54/100
+Community: 65.55/100 (80%)
+Financial: 70.48/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 89.02
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 57.95
+  Community Readiness: 62.95
+
+FINANCIALS:
+  ROE: 37.03%
+  ROA: 11.52%
+  Profit Margin: 8.45%
+  Revenue Growth: 3.10%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#6: HWM (STOCK)
+######################################################################
+
+CFM: 66.27/100
+Community: 61.43/100 (80%)
+Financial: 85.65/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 78.06
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 29.98%
+  ROA: 10.57%
+  Profit Margin: 18.09%
+  Revenue Growth: 9.20%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#7: DY (STOCK)
+######################################################################
+
+CFM: 66.07/100
+Community: 65.81/100 (80%)
+Financial: 67.12/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 80.44
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 59.30
+  Community Readiness: 71.20
+
+FINANCIALS:
+  ROE: 20.65%
+  ROA: 8.02%
+  Profit Margin: 5.23%
+  Revenue Growth: 14.50%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#8: AAON (STOCK)
+######################################################################
+
+CFM: 65.78/100
+Community: 65.01/100 (80%)
+Financial: 68.83/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 91.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 55.50
+  Community Readiness: 61.25
+
+FINANCIALS:
+  ROE: 15.52%
+  ROA: 8.03%
+  Profit Margin: 9.70%
+  Revenue Growth: 16.80%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#9: MLM (STOCK)
+######################################################################
+
+CFM: 65.37/100
+Community: 67.56/100 (80%)
+Financial: 56.62/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 93.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 58.20
+  Community Readiness: 66.75
+
+FINANCIALS:
+  ROE: 12.08%
+  ROA: 5.64%
+  Profit Margin: 16.46%
+  Revenue Growth: 2.70%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#10: PWR (STOCK)
+######################################################################
+
+CFM: 65.30/100
+Community: 67.62/100 (80%)
+Financial: 55.99/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 87.70
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 59.30
+  Community Readiness: 71.20
+
+FINANCIALS:
+  ROE: 13.73%
+  ROA: 5.15%
+  Profit Margin: 3.73%
+  Revenue Growth: 21.10%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#11: WMS (STOCK)
+######################################################################
+
+CFM: 65.06/100
+Community: 62.16/100 (80%)
+Financial: 76.63/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 76.86
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 55.50
+  Community Readiness: 64.00
+
+FINANCIALS:
+  ROE: 29.23%
+  ROA: 11.17%
+  Profit Margin: 14.82%
+  Revenue Growth: 1.80%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#12: FLR (STOCK)
+######################################################################
+
+CFM: 65.01/100
+Community: 66.75/100 (80%)
+Financial: 58.08/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 84.04
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 57.95
+  Community Readiness: 72.70
+
+FINANCIALS:
+  ROE: 99.65%
+  ROA: 2.24%
+  Profit Margin: 25.35%
+  Revenue Growth: -5.90%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#13: NVR (STOCK)
+######################################################################
+
+CFM: 64.39/100
+Community: 61.66/100 (80%)
+Financial: 75.31/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 72.07
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 59.30
+  Community Readiness: 62.95
+
+FINANCIALS:
+  ROE: 38.10%
+  ROA: 20.13%
+  Profit Margin: 14.18%
+  Revenue Growth: -0.90%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#14: CVCO (STOCK)
+######################################################################
+
+CFM: 64.30/100
+Community: 61.77/100 (80%)
+Financial: 74.39/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 72.24
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 57.95
+  Community Readiness: 64.60
+
+FINANCIALS:
+  ROE: 17.90%
+  ROA: 9.91%
+  Profit Margin: 8.99%
+  Revenue Growth: 16.60%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#15: EME (STOCK)
+######################################################################
+
+CFM: 64.18/100
+Community: 59.81/100 (80%)
+Financial: 81.67/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 57.80
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 57.95
+  Community Readiness: 71.20
+
+FINANCIALS:
+  ROE: 38.12%
+  ROA: 12.09%
+  Profit Margin: 7.07%
+  Revenue Growth: 17.40%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#16: AWI (STOCK)
+######################################################################
+
+CFM: 63.95/100
+Community: 56.73/100 (80%)
+Financial: 92.80/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 57.88
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 55.50
+  Community Readiness: 61.25
+
+FINANCIALS:
+  ROE: 39.29%
+  ROA: 10.65%
+  Profit Margin: 18.95%
+  Revenue Growth: 16.30%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#17: URI (STOCK)
+######################################################################
+
+CFM: 63.27/100
+Community: 60.11/100 (80%)
+Financial: 75.91/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 61.70
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 58.20
+  Community Readiness: 68.25
+
+FINANCIALS:
+  ROE: 29.30%
+  ROA: 8.97%
+  Profit Margin: 16.11%
+  Revenue Growth: 4.50%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#18: TOL (STOCK)
+######################################################################
+
+CFM: 62.90/100
+Community: 61.58/100 (80%)
+Financial: 68.22/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 70.20
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.60
+  Community Readiness: 67.20
+
+FINANCIALS:
+  ROE: 17.70%
+  ROA: 8.31%
+  Profit Margin: 12.64%
+  Revenue Growth: 8.00%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#19: CAT (STOCK)
+######################################################################
+
+CFM: 60.57/100
+Community: 58.40/100 (80%)
+Financial: 69.26/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 60.40
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 57.95
+  Community Readiness: 62.95
+
+FINANCIALS:
+  ROE: 52.71%
+  ROA: 8.55%
+  Profit Margin: 14.95%
+  Revenue Growth: -0.70%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#20: LEN (STOCK)
+######################################################################
+
+CFM: 60.28/100
+Community: 66.05/100 (80%)
+Financial: 37.18/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 91.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 57.95
+  Community Readiness: 62.95
+
+FINANCIALS:
+  ROE: 10.77%
+  ROA: 5.90%
+  Profit Margin: 7.72%
+  Revenue Growth: -6.40%
+
+RECOMMENDATION: BUY
+
+======================================================================
+

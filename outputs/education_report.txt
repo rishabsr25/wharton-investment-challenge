@@ -1,0 +1,673 @@
+
+======================================================================
+CFM BATCH ANALYSIS REPORT
+Generated: 2025-10-12 10:41:55
+Total Tickers Analyzed: 50
+Successful Analyses: 50
+Excluded/Failed: 0
+======================================================================
+
+SUMMARY TABLE
+======================================================================
+Ticker       CFM  Community  Financial   Type Rating                   
+----------------------------------------------------------------------
+AFYA       65.70      62.05      80.29  STOCK A-                       
+NCI        65.05      64.41      67.60  STOCK A-                       
+COCO       64.57      59.16      86.22  STOCK B+                       
+LAUR       64.35      59.95      81.93  STOCK B+                       
+DOCU       62.87      65.69      51.61  STOCK B+                       
+PRDO       62.84      56.26      89.16  STOCK B+                       
+GOTU       61.78      64.41      51.25  STOCK B+                       
+LRN        61.69      54.71      89.61  STOCK B+                       
+IDN        61.59      66.32      42.67  STOCK B+                       
+ENR        61.57      61.01      63.84  STOCK B+                       
+LOPE       61.20      53.83      90.67  STOCK B+                       
+TRIN       61.08      55.42      83.71  STOCK B+                       
+PWRD       60.20      56.50      75.00    ETF B+                       
+LINC       59.38      64.41      39.26  STOCK B                        
+ATGE       59.19      56.55      69.74  STOCK B                        
+VSTA       57.95      56.33      64.44  STOCK B                        
+BH         56.69      60.63      40.91  STOCK B                        
+UDMY       56.65      61.58      36.92  STOCK B                        
+COUR       56.30      59.67      42.83  STOCK B                        
+APEI       56.29      59.54      43.28  STOCK B                        
+UTI        55.61      51.79      70.89  STOCK B                        
+GHC        55.41      52.93      65.35  STOCK B                        
+BFAM       55.22      56.63      49.60  STOCK B                        
+ILMN       55.15      50.75      72.74  STOCK B                        
+MTG        55.11      51.39      69.99  STOCK B                        
+EDU        54.67      57.19      44.62  STOCK B-                       
+PSO        53.58      55.06      47.65  STOCK B-                       
+TAL        53.28      58.01      34.37  STOCK B-                       
+BKU        53.16      52.66      55.14  STOCK B-                       
+EDTK       52.95      57.54      34.58  STOCK B-                       
+GOOS       51.91      51.71      52.74  STOCK B-                       
+KHE        50.18      54.08      34.58  STOCK B-                       
+STRX       50.18      54.08      34.58  STOCK B-                       
+PSUN       50.18      54.08      34.58  STOCK B-                       
+TALD       50.18      54.08      34.58  STOCK B-                       
+SGJS       50.18      54.08      34.58  STOCK B-                       
+TALX       50.18      54.08      34.58  STOCK B-                       
+ADED       50.18      54.08      34.58  STOCK B-                       
+CHS        50.18      54.08      34.58  STOCK B-                       
+SGH        50.18      54.08      34.58  STOCK B-                       
+SCOE       50.18      54.08      34.58  STOCK B-                       
+HSOL       50.18      54.08      34.58  STOCK B-                       
+STU        50.18      54.08      34.58  STOCK B-                       
+LCA        50.18      54.08      34.58  STOCK B-                       
+LEDU       50.18      54.08      34.58  STOCK B-                       
+CPSI       50.18      54.08      34.58  STOCK B-                       
+INSG       49.88      57.58      19.12  STOCK C+                       
+NAD        48.36      54.45      24.02  STOCK C+                       
+CHGG       47.79      53.17      26.25  STOCK C+                       
+EDUC       45.31      50.08      26.25  STOCK C+                       
+
+======================================================================
+PORTFOLIO STATISTICS
+======================================================================
+CFM Scores:
+  Average: 55.14  |  Median: 54.89
+  Std Dev: 5.37   |  Range: 45.31 - 65.70
+
+Community Scores:
+  Average: 56.41  |  Median: 54.58
+  
+Financial Scores:
+  Average: 50.06  |  Median: 42.75
+
+Rating Distribution:
+  B-               21 ( 42.0%)
+  B                12 ( 24.0%)
+  B+               11 ( 22.0%)
+  C+                4 (  8.0%)
+  A-                2 (  4.0%)
+
+======================================================================
+TOP 20 MTWB-ALIGNED INVESTMENTS
+======================================================================
+
+ 1. AFYA   (STOCK) | CFM:  65.7 | Comm:  62.1 | Fin:  80.3
+    A- (Good - Above Average MTWB Fit)
+
+ 2. NCI    (STOCK) | CFM:  65.0 | Comm:  64.4 | Fin:  67.6
+    A- (Good - Above Average MTWB Fit)
+
+ 3. COCO   (STOCK) | CFM:  64.6 | Comm:  59.2 | Fin:  86.2
+    B+ (Above Average - Moderate MTWB Fit)
+
+ 4. LAUR   (STOCK) | CFM:  64.3 | Comm:  60.0 | Fin:  81.9
+    B+ (Above Average - Moderate MTWB Fit)
+
+ 5. DOCU   (STOCK) | CFM:  62.9 | Comm:  65.7 | Fin:  51.6
+    B+ (Above Average - Moderate MTWB Fit)
+
+ 6. PRDO   (STOCK) | CFM:  62.8 | Comm:  56.3 | Fin:  89.2
+    B+ (Above Average - Moderate MTWB Fit)
+
+ 7. GOTU   (STOCK) | CFM:  61.8 | Comm:  64.4 | Fin:  51.2
+    B+ (Above Average - Moderate MTWB Fit)
+
+ 8. LRN    (STOCK) | CFM:  61.7 | Comm:  54.7 | Fin:  89.6
+    B+ (Above Average - Moderate MTWB Fit)
+
+ 9. IDN    (STOCK) | CFM:  61.6 | Comm:  66.3 | Fin:  42.7
+    B+ (Above Average - Moderate MTWB Fit)
+
+10. ENR    (STOCK) | CFM:  61.6 | Comm:  61.0 | Fin:  63.8
+    B+ (Above Average - Moderate MTWB Fit)
+
+11. LOPE   (STOCK) | CFM:  61.2 | Comm:  53.8 | Fin:  90.7
+    B+ (Above Average - Moderate MTWB Fit)
+
+12. TRIN   (STOCK) | CFM:  61.1 | Comm:  55.4 | Fin:  83.7
+    B+ (Above Average - Moderate MTWB Fit)
+
+13. PWRD   (ETF  ) | CFM:  60.2 | Comm:  56.5 | Fin:  75.0
+    B+ (Above Average - Moderate MTWB Fit)
+
+14. LINC   (STOCK) | CFM:  59.4 | Comm:  64.4 | Fin:  39.3
+    B (Average - Some MTWB Fit)
+
+15. ATGE   (STOCK) | CFM:  59.2 | Comm:  56.5 | Fin:  69.7
+    B (Average - Some MTWB Fit)
+
+16. VSTA   (STOCK) | CFM:  57.9 | Comm:  56.3 | Fin:  64.4
+    B (Average - Some MTWB Fit)
+
+17. BH     (STOCK) | CFM:  56.7 | Comm:  60.6 | Fin:  40.9
+    B (Average - Some MTWB Fit)
+
+18. UDMY   (STOCK) | CFM:  56.6 | Comm:  61.6 | Fin:  36.9
+    B (Average - Some MTWB Fit)
+
+19. COUR   (STOCK) | CFM:  56.3 | Comm:  59.7 | Fin:  42.8
+    B (Average - Some MTWB Fit)
+
+20. APEI   (STOCK) | CFM:  56.3 | Comm:  59.5 | Fin:  43.3
+    B (Average - Some MTWB Fit)
+
+
+======================================================================
+
+
+
+======================================================================
+DETAILED REPORTS - TOP 20
+======================================================================
+
+
+######################################################################
+#1: AFYA (STOCK)
+######################################################################
+
+CFM: 65.70/100
+Community: 62.05/100 (80%)
+Financial: 80.29/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 80.57
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 16.45%
+  ROA: 8.42%
+  Profit Margin: 19.58%
+  Revenue Growth: 13.50%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#2: NCI (STOCK)
+######################################################################
+
+CFM: 65.05/100
+Community: 64.41/100 (80%)
+Financial: 67.60/100 (20%)
+Rating: A- (Good - Above Average MTWB Fit)
+
+COMPONENTS:
+  Modernization: 90.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 29.62%
+  ROA: 6.39%
+  Profit Margin: 3.42%
+  Revenue Growth: 62.40%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#3: COCO (STOCK)
+######################################################################
+
+CFM: 64.57/100
+Community: 59.16/100 (80%)
+Financial: 86.22/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 69.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 24.36%
+  ROA: 11.64%
+  Profit Margin: 11.50%
+  Revenue Growth: 17.10%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#4: LAUR (STOCK)
+######################################################################
+
+CFM: 64.35/100
+Community: 59.95/100 (80%)
+Financial: 81.93/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 69.40
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 61.25
+
+FINANCIALS:
+  ROE: 26.02%
+  ROA: 11.48%
+  Profit Margin: 16.41%
+  Revenue Growth: 5.00%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#5: DOCU (STOCK)
+######################################################################
+
+CFM: 62.87/100
+Community: 65.69/100 (80%)
+Financial: 51.61/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 63.70
+  Safety & Efficiency: 66.95
+  Comfort & Accessibility: 62.35
+  Community Readiness: 69.75
+
+FINANCIALS:
+  ROE: 14.23%
+  ROA: 4.04%
+  Profit Margin: 9.08%
+  Revenue Growth: 8.80%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#6: PRDO (STOCK)
+######################################################################
+
+CFM: 62.84/100
+Community: 56.26/100 (80%)
+Financial: 89.16/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 56.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 55.50
+  Community Readiness: 61.25
+
+FINANCIALS:
+  ROE: 16.39%
+  ROA: 9.86%
+  Profit Margin: 20.09%
+  Revenue Growth: 25.70%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#7: GOTU (STOCK)
+######################################################################
+
+CFM: 61.78/100
+Community: 64.41/100 (80%)
+Financial: 51.25/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 90.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: -32.70%
+  ROA: -9.03%
+  Profit Margin: -12.76%
+  Revenue Growth: 37.60%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#8: LRN (STOCK)
+######################################################################
+
+CFM: 61.69/100
+Community: 54.71/100 (80%)
+Financial: 89.61/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 48.46
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 61.25
+
+FINANCIALS:
+  ROE: 21.68%
+  ROA: 12.45%
+  Profit Margin: 11.97%
+  Revenue Growth: 47.80%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#9: IDN (STOCK)
+######################################################################
+
+CFM: 61.59/100
+Community: 66.32/100 (80%)
+Financial: 42.67/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 69.00
+  Safety & Efficiency: 66.95
+  Comfort & Accessibility: 62.35
+  Community Readiness: 67.00
+
+FINANCIALS:
+  ROE: -5.20%
+  ROA: -3.03%
+  Profit Margin: -4.44%
+  Revenue Growth: 9.70%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#10: ENR (STOCK)
+######################################################################
+
+CFM: 61.57/100
+Community: 61.01/100 (80%)
+Financial: 63.84/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 77.74
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 55.50
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 164.19%
+  ROA: 8.12%
+  Profit Margin: 8.60%
+  Revenue Growth: 3.40%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#11: LOPE (STOCK)
+######################################################################
+
+CFM: 61.20/100
+Community: 53.83/100 (80%)
+Financial: 90.67/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 44.94
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 61.25
+
+FINANCIALS:
+  ROE: 30.77%
+  ROA: 18.00%
+  Profit Margin: 22.15%
+  Revenue Growth: 8.80%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#12: TRIN (STOCK)
+######################################################################
+
+CFM: 61.08/100
+Community: 55.42/100 (80%)
+Financial: 83.71/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Modernization: 0.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 60.90
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 17.31%
+  ROA: 6.74%
+  Profit Margin: 54.44%
+  Revenue Growth: 28.70%
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#13: PWRD (ETF)
+######################################################################
+
+CFM: 60.20/100
+Community: 56.50/100 (80%)
+Financial: 75.00/100 (20%)
+Rating: B+ (Above Average - Moderate MTWB Fit)
+
+COMPONENTS:
+  Theme Alignment: 55.00
+  ESG Focus: 60.00
+  Sector Alignment: 55.00
+  Community Readiness: 56.50
+
+FINANCIAL: 75.00
+
+RECOMMENDATION: BUY
+
+======================================================================
+
+
+######################################################################
+#14: LINC (STOCK)
+######################################################################
+
+CFM: 59.38/100
+Community: 64.41/100 (80%)
+Financial: 39.26/100 (20%)
+Rating: B (Average - Some MTWB Fit)
+
+COMPONENTS:
+  Modernization: 90.00
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 8.27%
+  ROA: 3.22%
+  Profit Margin: 3.05%
+  Revenue Growth: 13.20%
+
+RECOMMENDATION: HOLD
+
+======================================================================
+
+
+######################################################################
+#15: ATGE (STOCK)
+######################################################################
+
+CFM: 59.19/100
+Community: 56.55/100 (80%)
+Financial: 69.74/100 (20%)
+Rating: B (Average - Some MTWB Fit)
+
+COMPONENTS:
+  Modernization: 58.53
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 16.60%
+  ROA: 7.87%
+  Profit Margin: 13.26%
+  Revenue Growth: 11.50%
+
+RECOMMENDATION: HOLD
+
+======================================================================
+
+
+######################################################################
+#16: VSTA (STOCK)
+######################################################################
+
+CFM: 57.95/100
+Community: 56.33/100 (80%)
+Financial: 64.44/100 (20%)
+Rating: B (Average - Some MTWB Fit)
+
+COMPONENTS:
+  Modernization: 57.66
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 10.03%
+  ROA: 1.46%
+  Profit Margin: 27.57%
+  Revenue Growth: 21.80%
+
+RECOMMENDATION: HOLD
+
+======================================================================
+
+
+######################################################################
+#17: BH (STOCK)
+######################################################################
+
+CFM: 56.69/100
+Community: 60.63/100 (80%)
+Financial: 40.91/100 (20%)
+Rating: B (Average - Some MTWB Fit)
+
+COMPONENTS:
+  Modernization: 76.22
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 55.50
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 6.82%
+  ROA: 1.47%
+  Profit Margin: 10.48%
+  Revenue Growth: 10.40%
+
+RECOMMENDATION: HOLD
+
+======================================================================
+
+
+######################################################################
+#18: UDMY (STOCK)
+######################################################################
+
+CFM: 56.65/100
+Community: 61.58/100 (80%)
+Financial: 36.92/100 (20%)
+Rating: B (Average - Some MTWB Fit)
+
+COMPONENTS:
+  Modernization: 77.31
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 58.20
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: -12.62%
+  ROA: -2.22%
+  Profit Margin: -3.85%
+  Revenue Growth: 2.80%
+
+RECOMMENDATION: HOLD
+
+======================================================================
+
+
+######################################################################
+#19: COUR (STOCK)
+######################################################################
+
+CFM: 56.30/100
+Community: 59.67/100 (80%)
+Financial: 42.83/100 (20%)
+Rating: B (Average - Some MTWB Fit)
+
+COMPONENTS:
+  Modernization: 71.03
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 56.85
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: -8.40%
+  ROA: -4.88%
+  Profit Margin: -7.06%
+  Revenue Growth: 9.90%
+
+RECOMMENDATION: HOLD
+
+======================================================================
+
+
+######################################################################
+#20: APEI (STOCK)
+######################################################################
+
+CFM: 56.29/100
+Community: 59.54/100 (80%)
+Financial: 43.28/100 (20%)
+Rating: B (Average - Some MTWB Fit)
+
+COMPONENTS:
+  Modernization: 71.85
+  Safety & Efficiency: 52.30
+  Comfort & Accessibility: 55.50
+  Community Readiness: 58.50
+
+FINANCIALS:
+  ROE: 10.20%
+  ROA: 5.95%
+  Profit Margin: 4.44%
+  Revenue Growth: 6.50%
+
+RECOMMENDATION: HOLD
+
+======================================================================
+
