@@ -1,0 +1,273 @@
+{
+    "sectors": {
+        "Construction & Infrastructure": ["PAVE", "JCI", "TT", "PWR", "EME"],
+        "Waste & Environmental Services": ["WM", "CWST"],
+        "Community & Outdoor Recreation": ["GRMN", "DKS", "SONY"],
+        "Consumer Staples": ["COST"],
+        "Materials": ["HDLMY", "MLM", "UFPI"],
+        "Energy & Utilities": ["ETR", "IBDRY", "GRID"]
+    },
+
+    "sector_weights": {
+        "Construction & Infrastructure": 0.215,
+        "Waste & Environmental Services": 0.11,
+        "Community & Outdoor Recreation": 0.13,
+        "Consumer Staples": 0.08,
+        "Materials": 0.09,
+        "Energy & Utilities": 0.185
+    },
+
+    "portfolio_metadata": {
+        "total_equity_allocation": 0.81,
+        "bonds_allocation": 0.19,
+        "target_return": "11-12%",
+        "time_horizon": "10 years",
+        "annual_withdrawal": 10000,
+        "withdrawal_start_year": 1,
+        "target_final_value": 1500000,
+        "mission": "Make the World Better Foundation - Community Revitalization",
+        "growth_rate": 0.10
+    },
+    
+    "holdings": {
+        "Construction & Infrastructure": {
+        "PAVE": { "weight": 0.05, "return": 0.1544, "volatility": 0.21 },
+        "JCI": { "weight": 0.035, "return": 0.1596, "volatility": 0.257 },
+        "TT": { "weight": 0.09, "return": 0.3011, "volatility": 0.265 },
+        "PWR": { "weight": 0.02, "return": 0.3578, "volatility": 0.362 },
+        "EME": { "weight": 0.02, "return": 0.2936, "volatility": 0.364 }
+        },
+        "Waste & Environmental Services": {
+        "WM": { "weight": 0.055, "return": 0.1719, "volatility": 0.162 },
+        "CWST": { "weight": 0.055, "return": 0.3045, "volatility": 0.267 }
+        },
+        "Community & Outdoor Recreation": {
+        "GRMN": { "weight": 0.075, "return": 0.2119, "volatility": 0.234 },
+        "DKS": { "weight": 0.02, "return": 0.214, "volatility": 0.39 },
+        "SONY": { "weight": 0.035, "return": 0.1999, "volatility": 0.271 }
+        },
+        "Consumer Staples": {
+        "COST": { "weight": 0.08, "return": 0.2092, "volatility": 0.208 }
+        },
+        "Materials": {
+        "HDLMY": { "weight": 0.045, "return": 0.123, "volatility": 0.18 },
+        "MLM": { "weight": 0.03, "return": 0.1561, "volatility": 0.263 },
+        "UFPI": { "weight": 0.015, "return": 0.1495, "volatility": 0.313 }
+        },
+        "Energy & Utilities": {
+        "ETR": { "weight": 0.05, "return": 0.1555, "volatility": 0.216 },
+        "IBDRY": { "weight": 0.055, "return": 0.1699, "volatility": 0.1882 },
+        "GRID": { "weight": 0.08, "return": 0.181, "volatility": 0.187 }
+        }
+    },
+
+    "views": {
+    "enabled": true,
+    "view_list": [
+        {
+            "name": "View 1",
+            "type": "absolute",
+            "tickers": ["COST"],
+            "expected_return": 0.2098,
+            "confidence": 66.85
+        },
+        {
+            "name": "View 2",
+            "type": "absolute",
+            "tickers": ["CWST"],
+            "expected_return": 0.3045,
+            "confidence": 63.09
+        },
+        {
+            "name": "View 3",
+            "type": "absolute",
+            "tickers": ["DKS"],
+            "expected_return": 0.2140,
+            "confidence": 72.73
+        },
+        {
+            "name": "View 4",
+            "type": "absolute",
+            "tickers": ["EME"],
+            "expected_return": 0.2936,
+            "confidence": 79.11
+        },
+        {
+            "name": "View 5",
+            "type": "absolute",
+            "tickers": ["ETR"],
+            "expected_return": 0.1555,
+            "confidence": 60.10
+        },
+        {
+            "name": "View 6",
+            "type": "absolute",
+            "tickers": ["GRID"],
+            "expected_return": 0.1810,
+            "confidence": 65.79
+        },
+        {
+            "name": "View 7",
+            "type": "absolute",
+            "tickers": ["GRMN"],
+            "expected_return": 0.2119,
+            "confidence": 84.52
+        },
+        {
+            "name": "View 8",
+            "type": "absolute",
+            "tickers": ["HDLMY"],
+            "expected_return": 0.1230,
+            "confidence": 72.36
+        },
+        {
+            "name": "View 9",
+            "type": "absolute",
+            "tickers": ["IBDRY"],
+            "expected_return": 0.1699,
+            "confidence": 74.31
+        },
+        {
+            "name": "View 10",
+            "type": "absolute",
+            "tickers": ["JCI"],
+            "expected_return": 0.1596,
+            "confidence": 40.23
+        },
+        {
+            "name": "View 11",
+            "type": "absolute",
+            "tickers": ["MLM"],
+            "expected_return": 0.1561,
+            "confidence": 57.98
+        },
+        {
+            "name": "View 12",
+            "type": "absolute",
+            "tickers": ["PAVE"],
+            "expected_return": 0.1544,
+            "confidence": 65.54
+        },
+        {
+            "name": "View 13",
+            "type": "absolute",
+            "tickers": ["PWR"],
+            "expected_return": 0.3578,
+            "confidence": 77.88
+        },
+        {
+            "name": "View 14",
+            "type": "absolute",
+            "tickers": ["SONY"],
+            "expected_return": 0.1999,
+            "confidence": 66.94
+        },
+        {
+            "name": "View 15",
+            "type": "absolute",
+            "tickers": ["TT"],
+            "expected_return": 0.3011,
+            "confidence": 75.04
+        },
+        {
+            "name": "View 16",
+            "type": "absolute",
+            "tickers": ["UFPI"],
+            "expected_return": 0.1495,
+            "confidence": 79.03
+        },
+        {
+            "name": "View 17",
+            "type": "absolute",
+            "tickers": ["WM"],
+            "expected_return": 0.1719,
+            "confidence": 66.50
+        }
+    ]
+},
+    
+    "bond_ladder": {
+        "bonds": [
+            {
+                "name": "T-BOND 6.625%",
+                "maturity": "Feb 2027",
+                "yield": 0.06625,
+                "allocation": 14000,
+                "purpose": "Year 1 withdrawal"
+            },
+            {
+                "name": "GILT 6.00%",
+                "maturity": "Aug 2027",
+                "yield": 0.06,
+                "allocation": 14000,
+                "purpose": "Year 2 withdrawal"
+            },
+            {
+                "name": "BTP 6.000% (2028)",
+                "maturity": "Dec 2028",
+                "yield": 0.06,
+                "allocation": 14000,
+                "purpose": "Year 3 withdrawal"
+            },
+            {
+                "name": "T-BOND 6.125%",
+                "maturity": "Aug 2029",
+                "yield": 0.06125,
+                "allocation": 14000,
+                "purpose": "Year 4 withdrawal"
+            },
+            {
+                "name": "BUND 6.250%",
+                "maturity": "Jan 2030",
+                "yield": 0.0625,
+                "allocation": 14000,
+                "purpose": "Year 5 withdrawal"
+            },
+            {
+                "name": "BTP 6.000% (2031)",
+                "maturity": "Jan 2031",
+                "yield": 0.06,
+                "allocation": 14000,
+                "purpose": "Year 6 withdrawal"
+            },
+            {
+                "name": "OAT 5.750%",
+                "maturity": "Oct 2032",
+                "yield": 0.0575,
+                "allocation": 14000,
+                "purpose": "Year 7 withdrawal"
+            }
+        ],
+        "total_allocation": 95000,
+        "weighted_average_yield": 0.06054
+    },
+
+    "cfm_scores": {
+        "ETR":  { "cfm": 69.08, "community": 71.49, "financial": 59.47, "rating": "A-" },
+        "PAVE": { "cfm": 68.88, "community": 67.35, "financial": 75.00, "rating": "A-" },
+        "IBDRY":{ "cfm": 68.83, "community": 70.81, "financial": 60.88, "rating": "A-" },
+        "GRID": { "cfm": 66.88, "community": 64.85, "financial": 75.00, "rating": "A-" },
+        "PWR":  { "cfm": 66.70, "community": 65.27, "financial": 72.39, "rating": "A-" },
+        "SONY": { "cfm": 66.09, "community": 64.04, "financial": 74.30, "rating": "A-" },
+        "COST": { "cfm": 66.05, "community": 65.15, "financial": 69.66, "rating": "A-" },
+        "GRMN": { "cfm": 65.86, "community": 62.72, "financial": 78.43, "rating": "A-" },
+        "DKS":  { "cfm": 65.84, "community": 65.75, "financial": 66.20, "rating": "A-" },
+        "MLM":  { "cfm": 64.08, "community": 63.18, "financial": 67.67, "rating": "B+" },
+        "EME":  { "cfm": 61.65, "community": 57.84, "financial": 76.88, "rating": "B+" },
+        "WM":   { "cfm": 61.54, "community": 58.75, "financial": 72.72, "rating": "B+" },
+        "TT":   { "cfm": 60.56, "community": 56.68, "financial": 76.06, "rating": "B+" },
+        "CWST": { "cfm": 59.56, "community": 60.92, "financial": 54.09, "rating": "B" },
+        "UFPI": { "cfm": 59.43, "community": 57.82, "financial": 65.89, "rating": "B" },
+        "HDLMY":{ "cfm": 58.12, "community": 55.47, "financial": 68.74, "rating": "B" },
+        "JCI":  { "cfm": 54.90, "community": 51.39, "financial": 68.96, "rating": "B-" }
+    },
+
+    "investment_thesis": {
+        "Construction & Infrastructure": "Core builders and systems integrators delivering the physical backbone of community projects, from HVAC to grid-connected infrastructure.",
+        "Waste & Environmental Services": "Essential services that manage recycling, landfill operations, and long term sustainable waste practices for community spaces.",
+        "Community & Outdoor Recreation": "Companies improving health, recreation, and outdoor engagement through consumer tech, sporting goods, and entertainment ecosystems.",
+        "Consumer Staples": "Reliable, stable companies providing everyday essentials while supporting predictable cash flow for mission-driven withdrawals.",
+        "Materials": "Suppliers of aggregates, lumber, concrete additives, and foundational materials required in every revitalization project.",
+        "Energy & Utilities": "Stable utilities and energy technology providers delivering reliable power and grid infrastructure to community facilities."
+    }
+}
