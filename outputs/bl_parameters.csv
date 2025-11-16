@@ -1,0 +1,11 @@
+Parameter,Value
+tau,0.025
+risk_free_rate,0.041080002784729
+lambda_risk_aversion,3.521882090787471
+bond_allocation,0.19
+equity_target,0.81
+n_views,0.0
+n_assets,17.0
+expected_return,0.08892770987537063
+volatility,0.16972183983052613
+sharpe_ratio,0.2819183856268553
