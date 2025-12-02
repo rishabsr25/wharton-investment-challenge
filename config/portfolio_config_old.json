@@ -1,0 +1,96 @@
+{
+    "sectors": {
+        "Digital Infrastructure & Urban Operations": ["MSFT", "ADSK", "ADBE", "EME"],
+        "Clean Energy": ["ENPH", "FSLR", "AES", "ICLN"],
+        "Construction/Infrastructure": ["MLI", "LYTS", "PHM", "IBP", "WMS", "PAVE"],
+        "Materials": ["UAN", "SSD", "CRH"],
+        "Utilities": ["AEP", "AWR", "DTE", "GRID"]
+    },
+    "sector_weights": {
+        "Digital Infrastructure & Urban Operations": 0.25,
+        "Clean Energy": 0.25,
+        "Construction/Infrastructure": 0.22,
+        "Materials": 0.13,
+        "Utilities": 0.10
+    },
+    "portfolio_metadata": {
+        "total_equity_allocation": 0.95,
+        "bonds_allocation": 0.05,
+        "target_return": "11-12%",
+        "time_horizon": "10 years",
+        "annual_withdrawal": 10000,
+        "withdrawal_start_year": 3,
+        "target_final_value": 1500000,
+        "mission": "Make the World Better Foundation - Community Revitalization"
+    },
+    "bond_ladder": {
+        "bonds": [
+            {
+                "name": "T-BOND 6.625%",
+                "maturity": "Feb 2027",
+                "yield": 0.06625,
+                "allocation": 5000,
+                "purpose": "Year 2 withdrawal"
+            },
+            {
+                "name": "T-BOND 6.375%",
+                "maturity": "Aug 2027",
+                "yield": 0.06375,
+                "allocation": 5000,
+                "purpose": "Year 2 withdrawal"
+            },
+            {
+                "name": "T-BOND 5.500%",
+                "maturity": "Aug 2028",
+                "yield": 0.055,
+                "allocation": 5000,
+                "purpose": "Year 3 withdrawal"
+            },
+            {
+                "name": "T-BOND 6.125%",
+                "maturity": "Aug 2029",
+                "yield": 0.06125,
+                "allocation": 5000,
+                "purpose": "Year 4 withdrawal"
+            },
+            {
+                "name": "T-BOND 6.250%",
+                "maturity": "May 2030",
+                "yield": 0.0625,
+                "allocation": 5000,
+                "purpose": "Year 5 withdrawal"
+            }
+        ],
+        "total_allocation": 25000,
+        "weighted_average_yield": 0.06175
+    },
+    "cfm_scores": {
+    "FSLR": {"cfm": 71.99, "community": 68.76, "financial": 84.91, "rating": "A"},
+    "ADSK": {"cfm": 71.89, "community": 68.20, "financial": 86.64, "rating": "A"},
+    "AWR": {"cfm": 71.62, "community": 72.02, "financial": 70.00, "rating": "A"},
+    "MSFT": {"cfm": 77.69, "community": 72.51, "financial": 98.42, "rating": "A+"},
+    "MLI": {"cfm": 69.53, "community": 65.01, "financial": 87.62, "rating": "A-"},
+    "PAVE": {"cfm": 68.88, "community": 67.35, "financial": 75.00, "rating": "A-"},
+    "PHM": {"cfm": 68.06, "community": 66.28, "financial": 75.17, "rating": "A-"},
+    "SSD": {"cfm": 68.03, "community": 67.04, "financial": 71.97, "rating": "A-"},
+    "UAN": {"cfm": 68.02, "community": 60.66, "financial": 97.47, "rating": "A-"},
+    "DTE": {"cfm": 68.00, "community": 71.05, "financial": 55.82, "rating": "A-"},
+    "AEP": {"cfm": 67.65, "community": 69.49, "financial": 60.32, "rating": "A-"},
+    "GRID": {"cfm": 66.88, "community": 64.85, "financial": 75.00, "rating": "A-"},
+    "IBP": {"cfm": 66.42, "community": 65.55, "financial": 69.90, "rating": "A-"},
+    "WMS": {"cfm": 66.37, "community": 62.16, "financial": 83.21, "rating": "A-"},
+    "ADBE": {"cfm": 65.64, "community": 58.98, "financial": 92.25, "rating": "A-"},
+    "EME": {"cfm": 63.99, "community": 59.81, "financial": 80.70, "rating": "B+"},
+    "CRH": {"cfm": 63.39, "community": 65.96, "financial": 53.12, "rating": "B+"},
+    "AES": {"cfm": 60.51, "community": 67.80, "financial": 31.37, "rating": "B+"},
+    "ENPH": {"cfm": 59.25, "community": 58.49, "financial": 62.26, "rating": "B"},
+    "LYTS": {"cfm": 57.70, "community": 59.33, "financial": 51.17, "rating": "B"},
+    "ICLN": {"cfm": 57.38, "community": 62.35, "financial": 37.50, "rating": "B"}
+},
+    "investment_thesis": {
+        "Digital Infrastructure & Urban Operations": "Modern community organizations require digital infrastructure. These companies provide enterprise software, design tools, public safety systems, and workflow automation that cities and nonprofits use to manage parks, recreation programs, and community services.",
+        "Clean Energy": "Clean energy infrastructure powers community facilities sustainably. Energy storage, solar manufacturing, clean utilities, and nuclear baseload provide the reliable, carbon-free power needed for community centers and public spaces.",
+        "Construction/Infrastructure": "These companies physically build Connor's vision. Aggregates for park paths, HVAC systems for community centers, homebuilding for neighborhood development, decking for outdoor spaces, and insulation for efficient facilities.",
+        "Materials": "Building materials supply the physical components. Precast concrete for foundations and walls, structural connectors for building integrity.",
+        "Utilities": "Essential power and water infrastructure serving communities. Stable, dividend-paying utilities provide the foundation for community operations and support annual portfolio withdrawals."}
+}
