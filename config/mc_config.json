@@ -1,0 +1,425 @@
+{
+    "simulation_config": {
+        "n_simulations": 10000,
+        "risk_free_rate": 0.04,
+        "random_seed": 42,
+        "transaction_cost_bps": 10,
+        "regime_switching_enabled": true,
+        "rebalancing_frequency": "quarterly",
+        "rebalancing_threshold": 0.05,
+        "bootstrap_enabled": true,
+        "bootstrap_block_size": 252,
+        "tax_rate_ltcg": 0.15,
+        "tax_rate_dividends": 0.15,
+        "inflation_rate": 0.025,
+        "df_students_t": 6
+    },
+
+    "portfolio_metadata": {
+        "starting_value": 500000,
+        "total_equity_allocation": 0.81,
+        "bonds_allocation": 0.19,
+        "target_final_value": 1500000,
+        "time_horizon": 10,
+        "mission": "Make the World Better Foundation - Community Revitalization",
+        "withdrawal_schedule": {
+            "enabled": true,
+            "first_withdrawal_year": 4,
+            "base_amount": 10000,
+            "adjust_for_inflation": true
+        }
+    },
+    
+    "holdings": {
+        "Construction & Infrastructure": {
+            "PAVE": {
+                "weight": 0.05,
+                "return": 0.1544,
+                "volatility": 0.2426,
+                "garch_omega": 0.00017605,
+                "garch_alpha": 0.1783,
+                "garch_beta": 0.7543,
+                "dividend_yield": 0.0052
+            },
+            "JCI": {
+                "weight": 0.035,
+                "return": 0.1596,
+                "volatility": 0.2923,
+                "garch_omega": 0.00053919,
+                "garch_alpha": 0.137,
+                "garch_beta": 0.7116,
+                "dividend_yield": 0.014
+            },
+            "TT": {
+                "weight": 0.09,
+                "return": 0.3011,
+                "volatility": 0.2904,
+                "garch_omega": 0.00020770,
+                "garch_alpha": 0.0787,
+                "garch_beta": 0.8614,
+                "dividend_yield": 0.0094
+            },
+            "PWR": {
+                "weight": 0.02,
+                "return": 0.3578,
+                "volatility": 0.3626,
+                "garch_omega": 0.00032681,
+                "garch_alpha": 0.0715,
+                "garch_beta": 0.8693,
+                "dividend_yield": 0.001
+            },
+            "EME": {
+                "weight": 0.02,
+                "return": 0.2936,
+                "volatility": 0.3552,
+                "garch_omega": 0.00048952,
+                "garch_alpha": 0.1494,
+                "garch_beta": 0.7694,
+                "dividend_yield": 0.0016
+            }
+        },
+        "Waste & Environmental Services": {
+            "WM": {
+                "weight": 0.055,
+                "return": 0.1719,
+                "volatility": 0.2013,
+                "garch_omega": 0.00027010,
+                "garch_alpha": 0.2542,
+                "garch_beta": 0.6044,
+                "dividend_yield": 0.0155
+            },
+            "CWST": {
+                "weight": 0.055,
+                "return": 0.3045,
+                "volatility": 0.2757,
+                "garch_omega": 0.00041640,
+                "garch_alpha": 0.1171,
+                "garch_beta": 0.7444,
+                "dividend_yield": 0.0
+            }
+        },
+        "Community & Outdoor Recreation": {
+            "GRMN": {
+                "weight": 0.075,
+                "return": 0.2119,
+                "volatility": 0.3056,
+                "garch_omega": 0.00111119,
+                "garch_alpha": 0.1058,
+                "garch_beta": 0.6087,
+                "dividend_yield": 0.0177
+            },
+            "DKS": {
+                "weight": 0.02,
+                "return": 0.214,
+                "volatility": 0.472,
+                "garch_omega": 0.00126014,
+                "garch_alpha": 0.1033,
+                "garch_beta": 0.7617,
+                "dividend_yield": 0.0209
+            },
+            "SONY": {
+                "weight": 0.035,
+                "return": 0.1999,
+                "volatility": 0.2947,
+                "garch_omega": 0.00072153,
+                "garch_alpha": 0.092,
+                "garch_beta": 0.7021,
+                "dividend_yield": 0.0054
+            }
+        },
+        "Consumer Staples": {
+            "COST": {
+                "weight": 0.08,
+                "return": 0.2092,
+                "volatility": 0.2276,
+                "garch_omega": 0.00009340,
+                "garch_alpha": 0.0942,
+                "garch_beta": 0.8659,
+                "dividend_yield": 0.0058
+            }
+        },
+        "Materials": {
+            "HDLMY": {
+                "weight": 0.045,
+                "return": 0.123,
+                "volatility": 0.345,
+                "garch_omega": 0.00019565,
+                "garch_alpha": 0.1186,
+                "garch_beta": 0.8454,
+                "dividend_yield": 0.0
+            },
+            "MLM": {
+                "weight": 0.03,
+                "return": 0.1561,
+                "volatility": 0.304,
+                "garch_omega": 0.00008501,
+                "garch_alpha": 0.0654,
+                "garch_beta": 0.9111,
+                "dividend_yield": 0.0053
+            },
+            "UFPI": {
+                "weight": 0.015,
+                "return": 0.1495,
+                "volatility": 0.3587,
+                "garch_omega": 0.00012394,
+                "garch_alpha": 0.0371,
+                "garch_beta": 0.938,
+                "dividend_yield": 0.0154
+            }
+        },
+        "Energy & Utilities": {
+            "ETR": {
+                "weight": 0.05,
+                "return": 0.1555,
+                "volatility": 0.2489,
+                "garch_omega": 0.00042781,
+                "garch_alpha": 0.1784,
+                "garch_beta": 0.6577,
+                "dividend_yield": 0.0272
+            },
+            "IBDRY": {
+                "weight": 0.055,
+                "return": 0.1699,
+                "volatility": 0.2319,
+                "garch_omega": 0.00009844,
+                "garch_alpha": 0.1091,
+                "garch_beta": 0.8466,
+                "dividend_yield": 0.0343
+            },
+            "GRID": {
+                "weight": 0.08,
+                "return": 0.181,
+                "volatility": 0.2268,
+                "garch_omega": 0.00006098,
+                "garch_alpha": 0.0972,
+                "garch_beta": 0.8746,
+                "dividend_yield": 0.0098
+            }
+        }
+    },
+
+    "bond_ladder": {
+        "bonds": [
+            {
+                "name": "T-BOND 6.625%",
+                "type": "government",
+                "country": "US",
+                "maturity_date": "2027-02-15",
+                "years_to_maturity": 1.2,
+                "coupon_rate": 0.06625,
+                "coupon_frequency": "semi-annual",
+                "duration": 1.16,
+                "yield": 0.06625,
+                "allocation": 14000,
+                "volatility": 0.015,
+                "purpose": "Year 1 withdrawal"
+            },
+            {
+                "name": "GILT 6.00%",
+                "type": "government",
+                "country": "UK",
+                "maturity_date": "2027-08-15",
+                "years_to_maturity": 1.7,
+                "coupon_rate": 0.06,
+                "coupon_frequency": "semi-annual",
+                "duration": 1.63,
+                "yield": 0.06,
+                "allocation": 14000,
+                "volatility": 0.018,
+                "purpose": "Year 2 withdrawal"
+            },
+            {
+                "name": "BTP 6.000% (2028)",
+                "type": "government",
+                "country": "Italy",
+                "maturity_date": "2028-12-15",
+                "years_to_maturity": 3.5,
+                "coupon_rate": 0.06,
+                "coupon_frequency": "semi-annual",
+                "duration": 3.35,
+                "yield": 0.06,
+                "allocation": 14000,
+                "volatility": 0.025,
+                "purpose": "Year 3 withdrawal"
+            },
+            {
+                "name": "T-BOND 6.125%",
+                "type": "government",
+                "country": "US",
+                "maturity_date": "2029-08-15",
+                "years_to_maturity": 4.7,
+                "coupon_rate": 0.06125,
+                "coupon_frequency": "semi-annual",
+                "duration": 4.55,
+                "yield": 0.06125,
+                "allocation": 14000,
+                "volatility": 0.032,
+                "purpose": "Year 4 withdrawal"
+            },
+            {
+                "name": "BUND 6.250%",
+                "type": "government",
+                "country": "Germany",
+                "maturity_date": "2030-01-15",
+                "years_to_maturity": 5.2,
+                "coupon_rate": 0.0625,
+                "coupon_frequency": "semi-annual",
+                "duration": 5.05,
+                "yield": 0.0625,
+                "allocation": 14000,
+                "volatility": 0.035,
+                "purpose": "Year 5 withdrawal"
+            },
+            {
+                "name": "BTP 6.000% (2031)",
+                "type": "government",
+                "country": "Italy",
+                "maturity_date": "2031-01-15",
+                "years_to_maturity": 6.2,
+                "coupon_rate": 0.06,
+                "coupon_frequency": "semi-annual",
+                "duration": 6.05,
+                "yield": 0.06,
+                "allocation": 14000,
+                "volatility": 0.040,
+                "purpose": "Year 6 withdrawal"
+            },
+            {
+                "name": "OAT 5.750%",
+                "type": "government",
+                "country": "France",
+                "maturity_date": "2032-10-15",
+                "years_to_maturity": 7.9,
+                "coupon_rate": 0.0575,
+                "coupon_frequency": "semi-annual",
+                "duration": 7.65,
+                "yield": 0.0575,
+                "allocation": 14000,
+                "volatility": 0.048,
+                "purpose": "Year 7 withdrawal"
+            }
+        ],
+        "total_allocation": 98000,
+        "weighted_average_yield": 0.06054
+    },
+
+    "output_config": {
+        "save_all_paths": false,
+        "save_percentiles": [1, 5, 10, 25, 50, 75, 90, 95, 99],
+        "export_format": "csv",
+        "create_visualizations": true,
+        "verbose": true
+    },
+    
+    "correlation_matrix": {
+        "COST":  {"COST": 1.00, "CWST": 0.39, "DKS": 0.29, "EME": 0.28, "ETR": 0.35, "GRID": 0.48, "GRMN": 0.39, "HDLMY": 0.29, "IBDRY": 0.35, "JCI": 0.36, "MLM": 0.34, "PAVE": 0.43, "PWR": 0.32, "SONY": 0.36, "TT": 0.40, "UFPI": 0.35, "WM": 0.43},
+        "CWST":  {"COST": 0.39, "CWST": 1.00, "DKS": 0.30, "EME": 0.32, "ETR": 0.49, "GRID": 0.52, "GRMN": 0.38, "HDLMY": 0.33, "IBDRY": 0.39, "JCI": 0.42, "MLM": 0.43, "PAVE": 0.55, "PWR": 0.39, "SONY": 0.29, "TT": 0.44, "UFPI": 0.43, "WM": 0.63},
+        "DKS":   {"COST": 0.29, "CWST": 0.30, "DKS": 1.00, "EME": 0.41, "ETR": 0.26, "GRID": 0.51, "GRMN": 0.40, "HDLMY": 0.35, "IBDRY": 0.17, "JCI": 0.46, "MLM": 0.44, "PAVE": 0.54, "PWR": 0.41, "SONY": 0.33, "TT": 0.43, "UFPI": 0.50, "WM": 0.22},
+        "EME":   {"COST": 0.28, "CWST": 0.32, "DKS": 0.41, "EME": 1.00, "ETR": 0.35, "GRID": 0.66, "GRMN": 0.43, "HDLMY": 0.48, "IBDRY": 0.29, "JCI": 0.61, "MLM": 0.54, "PAVE": 0.71, "PWR": 0.65, "SONY": 0.32, "TT": 0.59, "UFPI": 0.54, "WM": 0.33},
+        "ETR":   {"COST": 0.35, "CWST": 0.49, "DKS": 0.26, "EME": 0.35, "ETR": 1.00, "GRID": 0.49, "GRMN": 0.38, "HDLMY": 0.34, "IBDRY": 0.47, "JCI": 0.41, "MLM": 0.41, "PAVE": 0.53, "PWR": 0.36, "SONY": 0.27, "TT": 0.41, "UFPI": 0.38, "WM": 0.56},
+        "GRID":  {"COST": 0.48, "CWST": 0.52, "DKS": 0.51, "EME": 0.66, "ETR": 0.49, "GRID": 1.00, "GRMN": 0.59, "HDLMY": 0.65, "IBDRY": 0.55, "JCI": 0.74, "MLM": 0.67, "PAVE": 0.87, "PWR": 0.70, "SONY": 0.56, "TT": 0.69, "UFPI": 0.66, "WM": 0.45},
+        "GRMN":  {"COST": 0.39, "CWST": 0.38, "DKS": 0.40, "EME": 0.43, "ETR": 0.38, "GRID": 0.59, "GRMN": 1.00, "HDLMY": 0.40, "IBDRY": 0.32, "JCI": 0.48, "MLM": 0.49, "PAVE": 0.61, "PWR": 0.45, "SONY": 0.44, "TT": 0.50, "UFPI": 0.49, "WM": 0.37},
+        "HDLMY": {"COST": 0.29, "CWST": 0.33, "DKS": 0.35, "EME": 0.48, "ETR": 0.34, "GRID": 0.65, "GRMN": 0.40, "HDLMY": 1.00, "IBDRY": 0.42, "JCI": 0.49, "MLM": 0.48, "PAVE": 0.60, "PWR": 0.43, "SONY": 0.37, "TT": 0.48, "UFPI": 0.48, "WM": 0.34},
+        "IBDRY": {"COST": 0.35, "CWST": 0.39, "DKS": 0.17, "EME": 0.29, "ETR": 0.47, "GRID": 0.55, "GRMN": 0.32, "HDLMY": 0.42, "IBDRY": 1.00, "JCI": 0.35, "MLM": 0.39, "PAVE": 0.45, "PWR": 0.31, "SONY": 0.34, "TT": 0.37, "UFPI": 0.37, "WM": 0.43},
+        "JCI":   {"COST": 0.36, "CWST": 0.42, "DKS": 0.46, "EME": 0.61, "ETR": 0.41, "GRID": 0.74, "GRMN": 0.48, "HDLMY": 0.49, "IBDRY": 0.35, "JCI": 1.00, "MLM": 0.59, "PAVE": 0.75, "PWR": 0.60, "SONY": 0.40, "TT": 0.70, "UFPI": 0.56, "WM": 0.45},
+        "MLM":   {"COST": 0.34, "CWST": 0.43, "DKS": 0.44, "EME": 0.54, "ETR": 0.41, "GRID": 0.67, "GRMN": 0.49, "HDLMY": 0.48, "IBDRY": 0.39, "JCI": 0.59, "MLM": 1.00, "PAVE": 0.79, "PWR": 0.56, "SONY": 0.36, "TT": 0.63, "UFPI": 0.57, "WM": 0.44},
+        "PAVE":  {"COST": 0.43, "CWST": 0.55, "DKS": 0.54, "EME": 0.71, "ETR": 0.53, "GRID": 0.87, "GRMN": 0.61, "HDLMY": 0.60, "IBDRY": 0.45, "JCI": 0.75, "MLM": 0.79, "PAVE": 1.00, "PWR": 0.73, "SONY": 0.48, "TT": 0.74, "UFPI": 0.74, "WM": 0.52},
+        "PWR":   {"COST": 0.32, "CWST": 0.39, "DKS": 0.41, "EME": 0.65, "ETR": 0.36, "GRID": 0.70, "GRMN": 0.45, "HDLMY": 0.43, "IBDRY": 0.31, "JCI": 0.60, "MLM": 0.56, "PAVE": 0.73, "PWR": 1.00, "SONY": 0.35, "TT": 0.60, "UFPI": 0.48, "WM": 0.36},
+        "SONY":  {"COST": 0.36, "CWST": 0.29, "DKS": 0.33, "EME": 0.32, "ETR": 0.27, "GRID": 0.56, "GRMN": 0.44, "HDLMY": 0.37, "IBDRY": 0.34, "JCI": 0.40, "MLM": 0.36, "PAVE": 0.48, "PWR": 0.35, "SONY": 1.00, "TT": 0.39, "UFPI": 0.38, "WM": 0.26},
+        "TT":    {"COST": 0.40, "CWST": 0.44, "DKS": 0.43, "EME": 0.59, "ETR": 0.41, "GRID": 0.69, "GRMN": 0.50, "HDLMY": 0.48, "IBDRY": 0.37, "JCI": 0.70, "MLM": 0.63, "PAVE": 0.74, "PWR": 0.60, "SONY": 0.39, "TT": 1.00, "UFPI": 0.55, "WM": 0.47},
+        "UFPI":  {"COST": 0.35, "CWST": 0.43, "DKS": 0.50, "EME": 0.54, "ETR": 0.38, "GRID": 0.66, "GRMN": 0.49, "HDLMY": 0.48, "IBDRY": 0.37, "JCI": 0.56, "MLM": 0.57, "PAVE": 0.74, "PWR": 0.48, "SONY": 0.38, "TT": 0.55, "UFPI": 1.00, "WM": 0.35},
+        "WM":    {"COST": 0.43, "CWST": 0.63, "DKS": 0.22, "EME": 0.33, "ETR": 0.56, "GRID": 0.45, "GRMN": 0.37, "HDLMY": 0.34, "IBDRY": 0.43, "JCI": 0.45, "MLM": 0.44, "PAVE": 0.52, "PWR": 0.36, "SONY": 0.26, "TT": 0.47, "UFPI": 0.35, "WM": 1.00}
+    },
+
+    "regime_states": {
+        "bull": {
+            "probability": 0.57,
+            "return_multiplier": 1.12,
+            "volatility_multiplier": 0.88,
+            "transition_probs": {"bull": 0.80, "normal": 0.16, "bear": 0.04}
+        },
+        "normal": {
+            "probability": 0.30,
+            "return_multiplier": 1.0,
+            "volatility_multiplier": 1.0,
+            "transition_probs": {"bull": 0.27, "normal": 0.63, "bear": 0.10}
+        },
+        "bear": {
+            "probability": 0.13,
+            "return_multiplier": 0.55,
+            "volatility_multiplier": 1.55,
+            "transition_probs": {"bull": 0.12, "normal": 0.48, "bear": 0.40}
+        }
+    },
+
+
+    "sectors": {
+        "Construction & Infrastructure": ["PAVE", "JCI", "TT", "PWR", "EME"],
+        "Waste & Environmental Services": ["WM", "CWST"],
+        "Community & Outdoor Recreation": ["GRMN", "DKS", "SONY"],
+        "Consumer Staples": ["COST"],
+        "Materials": ["HDLMY", "MLM", "UFPI"],
+        "Energy & Utilities": ["ETR", "IBDRY", "GRID"]
+    },
+
+    "sector_weights": {
+        "Construction & Infrastructure": 0.215,
+        "Waste & Environmental Services": 0.11,
+        "Community & Outdoor Recreation": 0.13,
+        "Consumer Staples": 0.08,
+        "Materials": 0.09,
+        "Energy & Utilities": 0.185
+    },
+
+    "views": {
+        "enabled": true,
+        "view_list": [
+            {"name": "View 1", "type": "absolute", "tickers": ["COST"], "expected_return": 0.2098, "confidence": 66.85},
+            {"name": "View 2", "type": "absolute", "tickers": ["CWST"], "expected_return": 0.3045, "confidence": 63.09},
+            {"name": "View 3", "type": "absolute", "tickers": ["DKS"], "expected_return": 0.2140, "confidence": 72.73},
+            {"name": "View 4", "type": "absolute", "tickers": ["EME"], "expected_return": 0.2936, "confidence": 79.11},
+            {"name": "View 5", "type": "absolute", "tickers": ["ETR"], "expected_return": 0.1555, "confidence": 60.10},
+            {"name": "View 6", "type": "absolute", "tickers": ["GRID"], "expected_return": 0.1810, "confidence": 65.79},
+            {"name": "View 7", "type": "absolute", "tickers": ["GRMN"], "expected_return": 0.2119, "confidence": 84.52},
+            {"name": "View 8", "type": "absolute", "tickers": ["HDLMY"], "expected_return": 0.1230, "confidence": 72.36},
+            {"name": "View 9", "type": "absolute", "tickers": ["IBDRY"], "expected_return": 0.1699, "confidence": 74.31},
+            {"name": "View 10", "type": "absolute", "tickers": ["JCI"], "expected_return": 0.1596, "confidence": 40.23},
+            {"name": "View 11", "type": "absolute", "tickers": ["MLM"], "expected_return": 0.1561, "confidence": 57.98},
+            {"name": "View 12", "type": "absolute", "tickers": ["PAVE"], "expected_return": 0.1544, "confidence": 65.54},
+            {"name": "View 13", "type": "absolute", "tickers": ["PWR"], "expected_return": 0.3578, "confidence": 77.88},
+            {"name": "View 14", "type": "absolute", "tickers": ["SONY"], "expected_return": 0.1999, "confidence": 66.94},
+            {"name": "View 15", "type": "absolute", "tickers": ["TT"], "expected_return": 0.3011, "confidence": 75.04},
+            {"name": "View 16", "type": "absolute", "tickers": ["UFPI"], "expected_return": 0.1495, "confidence": 79.03},
+            {"name": "View 17", "type": "absolute", "tickers": ["WM"], "expected_return": 0.1719, "confidence": 66.50}
+        ]
+    },
+
+    "cfm_scores": {
+        "ETR":  {"cfm": 69.08, "community": 71.49, "financial": 59.47, "rating": "A-"},
+        "PAVE": {"cfm": 68.88, "community": 67.35, "financial": 75.00, "rating": "A-"},
+        "IBDRY":{"cfm": 68.83, "community": 70.81, "financial": 60.88, "rating": "A-"},
+        "GRID": {"cfm": 66.88, "community": 64.85, "financial": 75.00, "rating": "A-"},
+        "PWR":  {"cfm": 66.70, "community": 65.27, "financial": 72.39, "rating": "A-"},
+        "SONY": {"cfm": 66.09, "community": 64.04, "financial": 74.30, "rating": "A-"},
+        "COST": {"cfm": 66.05, "community": 65.15, "financial": 69.66, "rating": "A-"},
+        "GRMN": {"cfm": 65.86, "community": 62.72, "financial": 78.43, "rating": "A-"},
+        "DKS":  {"cfm": 65.84, "community": 65.75, "financial": 66.20, "rating": "A-"},
+        "MLM":  {"cfm": 64.08, "community": 63.18, "financial": 67.67, "rating": "B+"},
+        "EME":  {"cfm": 61.65, "community": 57.84, "financial": 76.88, "rating": "B+"},
+        "WM":   {"cfm": 61.54, "community": 58.75, "financial": 72.72, "rating": "B+"},
+        "TT":   {"cfm": 60.56, "community": 56.68, "financial": 76.06, "rating": "B+"},
+        "CWST": {"cfm": 59.56, "community": 60.92, "financial": 54.09, "rating": "B"},
+        "UFPI": {"cfm": 59.43, "community": 57.82, "financial": 65.89, "rating": "B"},
+        "HDLMY":{"cfm": 58.12, "community": 55.47, "financial": 68.74, "rating": "B"},
+        "JCI":  {"cfm": 54.90, "community": 51.39, "financial": 68.96, "rating": "B-"}
+    },
+
+    "investment_thesis": {
+        "Construction & Infrastructure": "Core builders and systems integrators delivering the physical backbone of community projects, from HVAC to grid-connected infrastructure.",
+        "Waste & Environmental Services": "Essential services that manage recycling, landfill operations, and long term sustainable waste practices for community spaces.",
+        "Community & Outdoor Recreation": "Companies improving health, recreation, and outdoor engagement through consumer tech, sporting goods, and entertainment ecosystems.",
+        "Consumer Staples": "Reliable, stable companies providing everyday essentials while supporting predictable cash flow for mission-driven withdrawals.",
+        "Materials": "Suppliers of aggregates, lumber, concrete additives, and foundational materials required in every revitalization project.",
+        "Energy & Utilities": "Stable utilities and energy technology providers delivering reliable power and grid infrastructure to community facilities."
+    }
+}
