@@ -4,7 +4,6 @@ __pycache__/
 .env
 .venv/
 venv/
-*.xlsx
 *.xls
 .DS_Store
 Thumbs.db
